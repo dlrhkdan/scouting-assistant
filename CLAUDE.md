@@ -14,6 +14,8 @@ Reply to the user in Korean.
    Run with system `python3`; do not rely on `.venv/`.
    Exception: the web UI (`app.py`) may use Streamlit. app.py only displays scout.py
    results. It imports scout.py functions and never computes numbers itself.
+   Run it with `.venv/bin/streamlit run app.py` (streamlit pinned in `requirements-app.txt`).
+   The web UI is read-only: no `rate`/`note` there.
 3. **Always label the league.** Every player in output shows `K1` or `K2`.
    Never mix K League 1 and K League 2 in one ranking silently — rank them separately
    by default, and if they are combined on request, keep the league column visible and say so.
@@ -71,7 +73,9 @@ Slash commands: `/compare`, `/report`, `/note` (in `.claude/commands/`).
 
 After changing scout.py, run `python3 tests/check_per90.py`, `python3 tests/check_grades.py` and
 `python3 tests/check_similar.py` and `python3 tests/check_roles.py` (all recompute values from the CSV without importing scout.py;
-exit 1 on any mismatch). Record verification cases in
+exit 1 on any mismatch). After changing app.py (or scout.py output), also run
+`.venv/bin/python tests/check_app.py` (headless: every tab renders, every table equals the
+CLI output, chart percentiles equal an independent recompute). Record verification cases in
 `docs/verification.md`, with actual results copied from command output only.
 
 ## Data notes (data/players.csv)

@@ -288,6 +288,18 @@ def role_score(p, role, pv):
     return total / wsum, parts, any(x is None for x in parts.values())
 
 
+def metric_percentiles(players, p, keys=None):
+    """{metric: league percentile or None} for p against its league's grading pool
+    (same rule as stat grades). Used by the web UI's comparison chart."""
+    out = {}
+    pool = grade_pool(players, p["lg"])
+    for k in keys or SIMILAR_METRICS:
+        v = grade_value(p, k)
+        vals = [x for x in (grade_value(q, k) for q in pool) if x is not None]
+        out[k] = percentile(v, vals) if v is not None and vals else None
+    return out
+
+
 def fmt_rating(p, attr):
     return p["rating_" + attr].strip() or "-"
 
