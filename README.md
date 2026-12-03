@@ -27,7 +27,7 @@ python3 scout.py --help
 python3 scout.py metrics
 ```
 
-하위 명령: `list`, `rank`, `compare`, `show`, `note`, `metrics`.
+하위 명령: `list`, `rank`, `compare`, `show`, `grades`, `rate`, `note`, `metrics`.
 주요 필터: `--league K1|K2|all`, `--min-minutes 600`, `--include-small`, `--specialists`, `--side L|R`, `--max-age N`, `--save`.
 
 예시:
@@ -41,7 +41,17 @@ python3 scout.py rank --by passes --side L --max-age 23 --specialists --top 5 --
 
 # 선수 한 명의 전체 프로필 (데이터 메모와 관찰 메모 포함)
 python3 scout.py show "Choi Woo-Jin@Jeonbuk Hyundai Motors FC"
+
+# 기록 등급(1–10)과 내 평점을 나란히 보기
+python3 scout.py grades "Choi Woo-Jin@Jeonbuk Hyundai Motors FC" "Kim Jae-Hyun@FC Anyang"
+
+# 내가 직접 본 선수에게 평점 입력 (1–10, 준 항목만 바뀜)
+python3 scout.py rate "Kim Jae-Hyun@FC Anyang" --defending 7 --crossing 6
 ```
+
+**기록 등급과 내 평점은 다릅니다.**
+- 기록 등급(`grades`, `show`): `scout.py`가 같은 리그 600분 이상 풀백 안에서 백분위를 계산해 1–10으로 바꾼 값입니다. buildup(패스/90, 패스 성공률), defending(태클·인터셉트·리커버리/90), crossing(크로스/90, 크로스 성공률. 시도 10회 이상일 때만) 세 항목만 있습니다. speed와 stamina는 데이터가 없어 등급이 없습니다. CSV에 저장하지 않습니다.
+- 내 평점(`rate`): 직접 본 선수에게만 제가 매기는 1–10점이고, CSV의 `rating_*` 칸에 저장됩니다.
 
 선수는 `Name@Team` 형식으로 지정합니다. 같은 이름이 다른 클럽에 있을 수 있기 때문입니다.
 
@@ -57,7 +67,7 @@ python3 scout.py show "Choi Woo-Jin@Jeonbuk Hyundai Motors FC"
 - Project 1 때 적은 메모는 `(10-27 note)`를 붙여 남겼습니다. 지금은 맞지 않을 수 있습니다.
 - 누적 기록은 시즌 합계이고, 90분당 값은 `scout.py`가 `league_minutes`로 계산합니다.
 - `duels_won_pct`는 FotMob의 "볼 경합 성공 %" 값입니다. `ground_duels_won_pct`와는 서로 비교하지 않습니다.
-- `rating_*` 칸은 제 평가를 위해 일부러 비워 두었습니다.
+- `rating_*` 칸은 제가 직접 본 선수에게만 `scout.py rate`로 채웁니다.
 - `notes`에는 확인할 내용(임대, 계약 만료, "to verify")이 있으며, 확정된 사실로 다루지 않습니다.
 
 ## 4. 작업 과정

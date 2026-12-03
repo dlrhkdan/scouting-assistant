@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scouting assistant for U24 full-backs in K League 1 and 2.
+"""Scouting assistant for K League 1 and 2 full-backs (U24 focus).
 
 Every number shown to the user comes from this script. Standard library only.
 
@@ -7,6 +7,8 @@ Every number shown to the user comes from this script. Standard library only.
     python3 scout.py rank --by tackles [filters] [--top N] [--combine]
     python3 scout.py compare "Name@Team" "Name@Team" ...
     python3 scout.py show "Name@Team"
+    python3 scout.py grades "Name@Team" ...
+    python3 scout.py rate "Name@Team" --defending 7 [--speed N ...]
     python3 scout.py note "Name@Team" "text"
 """
 import argparse
@@ -41,6 +43,20 @@ METRICS = {
     "ground_duels": ("Ground duels won", "pct", ["ground_duels_won_pct"], None),
     "aerial": ("Aerial duels won", "pct", ["aerial_duels_won_pct"], None),
 }
+
+# User's own ratings (1-10), stored in rating_<attr> columns, entered only via `rate`.
+RATING_ATTRS = ["speed", "buildup", "defending", "crossing", "stamina"]
+
+# Stat grades: league percentile of each metric, averaged per attribute, mapped to 1-10.
+# Pool = same league, league minutes >= GRADE_POOL_MIN (fixed; filters do not change it).
+# speed and stamina have no source data, so they get no stat grade.
+GRADE_ATTRS = {
+    "buildup": ["passes", "pass_acc"],
+    "defending": ["tackles", "interceptions", "recoveries"],
+    "crossing": ["crosses", "cross_acc"],
+}
+GRADE_POOL_MIN = 600
+MIN_CROSS_ATTEMPTS = 10  # below this, cross accuracy is left out of the crossing grade
 
 
 def die(msg):
@@ -138,6 +154,98 @@ def fmt_metric(p, key):
     if count is not None and v > 0:
         s += f" ({int(count)}/{round(count * 100 / v)})"
     return s
+
+
+def cross_attempts(p):
+    """Cross attempts implied by successful crosses and cross accuracy, or None."""
+    count, pct = num(p["successful_crosses"]), num(p["crosses_acc_pct"])
+    if count is None or not pct:
+        return None
+    return round(count * 100 / pct)
+
+
+def grade_value(p, key):
+    """Metric value used for grading, or None if it must be left out."""
+    if key == "cross_acc":
+        attempts = cross_attempts(p)
+        if attempts is None or attempts < MIN_CROSS_ATTEMPTS:
+            return None
+    return metric_value(p, key)
+
+
+def grade_pool(players, lg):
+    return [p for p in players if p["lg"] == lg and p["minutes"] is not None
+            and p["minutes"] >= GRADE_POOL_MIN]
+
+
+def percentile(v, values):
+    """Share of values below v, ties counted half, in percent (v is one of values)."""
+    below = sum(1 for x in values if x < v)
+    equal = sum(1 for x in values if x == v)
+    return (below + 0.5 * equal) * 100 / len(values)
+
+
+def stat_grades(players, p):
+    """{attr: (grade, attr percentile, [(metric, value, percentile)], skipped)} or None
+    if the player is outside the grading pool."""
+    if p["minutes"] is None or p["minutes"] < GRADE_POOL_MIN:
+        return None
+    pool = grade_pool(players, p["lg"])
+    out = {}
+    for attr, keys in GRADE_ATTRS.items():
+        parts, skipped = [], []
+        for k in keys:
+            v = grade_value(p, k)
+            if v is None:
+                skipped.append(k)
+                continue
+            values = [x for x in (grade_value(q, k) for q in pool) if x is not None]
+            parts.append((k, v, percentile(v, values), len(values)))
+        if parts:
+            pct = sum(x[2] for x in parts) / len(parts)
+            out[attr] = (min(10, 1 + int(pct // 10)), pct, parts, skipped)
+        else:
+            out[attr] = (None, None, [], skipped)
+    return out
+
+
+def fmt_rating(p, attr):
+    return p["rating_" + attr].strip() or "-"
+
+
+def grade_section(players, p):
+    """Markdown lines: stat grades (computed) next to the user's own ratings."""
+    lines = []
+    g = stat_grades(players, p)
+    if g is None:
+        lines.append(f"Stat grades: none — {sample_flag(p, GRADE_POOL_MIN)} "
+                     f"({fmt_minutes(p)} league min; grading needs {GRADE_POOL_MIN}+).")
+        lines.append("")
+    else:
+        n = len(grade_pool(players, p["lg"]))
+        lines.append(f"Stat grade pool: {p['lg']} full-backs with {GRADE_POOL_MIN}+ league min (n={n}).")
+        flag = sample_flag(p, GRADE_POOL_MIN)
+        if flag:
+            lines.append(f"Note: {flag} ({fmt_minutes(p)} league min).")
+        lines.append("")
+    rows = []
+    for attr in RATING_ATTRS:
+        if attr not in GRADE_ATTRS:
+            rows.append([attr, "no data", "-", "-", fmt_rating(p, attr)])
+            continue
+        if g is None:
+            rows.append([attr, "-", "-", "-", fmt_rating(p, attr)])
+            continue
+        grade, pct, parts, skipped = g[attr]
+        detail = ", ".join(f"{METRICS[k][0]} {fmt_metric(p, k)} → p{x:.1f} (n={m})" for k, _, x, m in parts)
+        if "cross_acc" in skipped and metric_value(p, "cross_acc") is not None:
+            detail += f"; cross accuracy left out ({cross_attempts(p)} attempts < {MIN_CROSS_ATTEMPTS})"
+        elif skipped:
+            detail += ("; " if detail else "") + "no data: " + ", ".join(METRICS[k][0] for k in skipped)
+        rows.append([attr, grade if grade is not None else "-", f"{pct:.1f}" if pct is not None else "-",
+                     detail, fmt_rating(p, attr)])
+    lines += table(["Attribute", "Stat grade (1-10)", "Percentile", "Based on", "My rating"], rows)
+    return lines
 
 
 def fmt_value(p):
@@ -285,6 +393,7 @@ def cmd_show(players, args):
     info += [[METRICS[k][0], fmt_metric(p, k)] for k in METRICS]
     info += [["Source", f"{p['source']} (as of {p['as_of_date']})"], ["Data notes", p["notes"] or "-"]]
     lines += table(["Field", "Value"], info)
+    lines += ["", "### Stat grades (scout.py) and my ratings", ""] + grade_section(players, p)
     path = watchlist_path(p)
     lines += ["", "### Watchlist notes", ""]
     if os.path.exists(path):
@@ -293,6 +402,43 @@ def cmd_show(players, args):
     else:
         lines.append("(none)")
     return lines, f"show_{slug(p['name'])}_{slug(p['team'])}"
+
+
+def cmd_grades(players, args):
+    ps = [resolve(players, q) for q in args.players]
+    lines = ["## Stat grades (computed by scout.py) and my ratings", "",
+             f"Grade = 1 + floor(attribute percentile / 10), max 10. Attribute percentile = mean of its "
+             f"metrics' league percentiles (ties count half). Pool is fixed: same league, "
+             f"{GRADE_POOL_MIN}+ league min; filters do not change it.", ""]
+    for p in ps:
+        lines += [f"### {p['id']} ({p['lg']})", ""] + grade_section(players, p) + [""]
+    return lines, "grades_" + "_".join(slug(p["name"]) for p in ps)[:80]
+
+
+def cmd_rate(players, args):
+    p = resolve(players, args.player)
+    new = {a: getattr(args, a) for a in RATING_ATTRS if getattr(args, a) is not None}
+    if not new:
+        die("Give at least one rating, e.g. --defending 7.")
+    with open(DATA, encoding="utf-8", newline="") as f:
+        reader = csv.DictReader(f)
+        fields, rows = reader.fieldnames, list(reader)
+    hits = [r for r in rows if r["name"] == p["name"] and r["team"] == p["team"]]
+    if len(hits) != 1:
+        die(f"Expected one CSV row for {p['id']}, found {len(hits)}.")
+    changes = []
+    for a, v in new.items():
+        col = "rating_" + a
+        changes.append(f"  {a}: {hits[0][col] or '-'} -> {v}")
+        hits[0][col] = str(v)
+    tmp = DATA + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
+    os.replace(tmp, DATA)  # atomic: the CSV is either old or fully new
+    print(f"My ratings updated for {p['id']} ({p['lg']}):")
+    print("\n".join(changes))
 
 
 def cmd_note(players, args):
@@ -357,7 +503,7 @@ def main():
     common.add_argument("--max-age", type=int)
     common.add_argument("--save", action="store_true", help="also save output to reports/")
 
-    parser = argparse.ArgumentParser(description="U24 full-back scouting, K League 1 & 2")
+    parser = argparse.ArgumentParser(description="Full-back scouting, K League 1 & 2 (U24 focus)")
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("list", parents=[common], help="list players matching filters")
     rank = sub.add_parser("rank", parents=[common], help="rank by one metric, per league")
@@ -372,19 +518,28 @@ def main():
     note.add_argument("player", metavar="Name@Team")
     note.add_argument("text")
     note.add_argument("--date", help="YYYY-MM-DD (default: today)")
+    grades = sub.add_parser("grades", parents=[common], help="stat grades (1-10) next to my ratings")
+    grades.add_argument("players", nargs="+", metavar="Name@Team")
+    rate = sub.add_parser("rate", help="set my own ratings (1-10) in the CSV")
+    rate.add_argument("player", metavar="Name@Team")
+    for a in RATING_ATTRS:
+        rate.add_argument(f"--{a}", type=int, choices=range(1, 11), metavar="1-10")
     sub.add_parser("metrics", help="list metric keys for rank --by")
     args = parser.parse_args()
 
     players = load()
     if args.cmd == "note":
         return cmd_note(players, args)
+    if args.cmd == "rate":
+        return cmd_rate(players, args)
     if args.cmd == "metrics":
         for k, (label, kind, cols, _) in METRICS.items():
             print(f"{k:14} {label} [{kind}: {'+'.join(cols)}]")
         return
     if args.cmd == "compare" and len(args.players) < 2:
         die("compare needs at least two players.")
-    lines, name = {"list": cmd_list, "rank": cmd_rank, "compare": cmd_compare, "show": cmd_show}[args.cmd](players, args)
+    cmds = {"list": cmd_list, "rank": cmd_rank, "compare": cmd_compare, "show": cmd_show, "grades": cmd_grades}
+    lines, name = cmds[args.cmd](players, args)
     print("\n".join(lines))
     if args.save:
         save_report(lines, name, args)

@@ -42,6 +42,8 @@ python3 scout.py rank    --by <metric> [filters] [--top N] [--combine]
 python3 scout.py compare "Name@Team" "Name@Team" ... [filters]
 python3 scout.py show    "Name@Team"
 python3 scout.py note    "Name@Team" "text" [--date YYYY-MM-DD]
+python3 scout.py grades  "Name@Team" ...
+python3 scout.py rate    "Name@Team" [--speed N] [--buildup N] [--defending N] [--crossing N] [--stamina N]
 python3 scout.py metrics
 ```
 Filters: `--league K1|K2|all`, `--min-minutes 600`, `--include-small`, `--specialists`,
@@ -49,12 +51,17 @@ Filters: `--league K1|K2|all`, `--min-minutes 600`, `--include-small`, `--specia
 Rankings use one metric at a time, except `role` scores. Role weights are defined in
 scout.py (user-chosen) and every role score output shows the per-metric breakdown
 next to the total. U24 means age 24 and under.
+Stat grades (`grades`, also in `show`): pool = same league, 600+ league min (fixed, filters
+don't change it); metric percentile with ties counted half; attribute = mean of its metrics'
+percentiles; grade = 1 + floor(pct/10), max 10. buildup = passes/90 + pass accuracy;
+defending = tackles/90 + interceptions/90 + recoveries/90; crossing = crosses/90 + cross
+accuracy (only with 10+ cross attempts). `rate` is run only when the user gives the values.
 Slash commands: `/compare`, `/report`, `/note` (in `.claude/commands/`).
 
 ## Verification
 
-After changing scout.py, run `python3 tests/check_per90.py` (recomputes per-90 values from
-the CSV without importing scout.py; exits 1 on any mismatch). Record verification cases in
+After changing scout.py, run `python3 tests/check_per90.py` and `python3 tests/check_grades.py`
+(both recompute values from the CSV without importing scout.py; exit 1 on any mismatch). Record verification cases in
 `docs/verification.md`, with actual results copied from command output only.
 
 ## Data notes (data/players.csv)
