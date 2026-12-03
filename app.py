@@ -47,7 +47,22 @@ BY_ID = {p["id"]: p for p in PLAYERS}
 
 def label(pid):
     p = BY_ID[pid]
-    return f"{pid} ({p['lg']}, {p['age']})"
+    mins = "분 미상" if p["minutes"] is None else f"리그 {scout.fmt_minutes(p)}분"
+    return f"{pid} ({p['lg']}, {p['age']}, {mins})"
+
+
+def sample_notes(pid, pct):
+    """Warnings for the comparison chart, from scout.py's own sample flag (600-min grading pool)."""
+    p = BY_ID[pid]
+    flag = scout.sample_flag(p, scout.GRADE_POOL_MIN)
+    if all(v is None for v in pct.values()):
+        why = "2026 리그 기록 없음" if p["minutes"] is None else "백분위를 낼 지표 없음"
+        return [f"{pid}: {why} ({flag or 'ok'}) — 막대 없음."]
+    if flag.startswith("small sample"):
+        return [f"{pid}: {flag} (리그 {scout.fmt_minutes(p)}분, 600분 미만) — 백분위를 믿기 어렵습니다."]
+    if flag:
+        return [f"{pid}: {flag} (리그 {scout.fmt_minutes(p)}분)."]
+    return []
 
 
 # ---------- sidebar filters ----------
@@ -85,14 +100,20 @@ with tab_cmp:
     a = c1.selectbox("선수 A", IDS, index=None, format_func=label, placeholder="이름으로 검색")
     b = c2.selectbox("선수 B", IDS, index=None, format_func=label, placeholder="이름으로 검색")
     if a and b and a != b:
-        rows = []
+        rows, notes = [], []
         for pid in (a, b):
             pct = scout.metric_percentiles(PLAYERS, BY_ID[pid])
+            notes += sample_notes(pid, pct)
             for k, v in pct.items():
                 if v is not None:
                     rows.append({"player": f"{pid} ({BY_ID[pid]['lg']})", "metric": scout.METRICS[k][0],
                                  "percentile": round(v, 1), "value": scout.fmt_metric(BY_ID[pid], k)})
         st.subheader("리그 내 백분위 비교")
+        if BY_ID[a]["lg"] != BY_ID[b]["lg"]:
+            st.warning(f"리그가 다릅니다 ({BY_ID[a]['lg']} vs {BY_ID[b]['lg']}). 백분위는 각자 자기 리그 기준이라 "
+                       "같은 숫자라도 같은 수준이 아닙니다.")
+        for n in notes:
+            st.warning(n)
         st.caption("각 선수는 자기 리그(600분 이상 풀백) 기준 백분위입니다. K1과 K2 선수를 비교하면 "
                    "리그 수준 차이는 반영되지 않습니다. 막대가 없으면 데이터가 없거나 크로스 시도 10회 미만입니다.")
         order = [scout.METRICS[k][0] for k in scout.SIMILAR_METRICS]

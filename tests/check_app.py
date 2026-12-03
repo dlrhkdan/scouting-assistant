@@ -71,6 +71,27 @@ check("compare tab renders", not at.exception, str(at.exception))
 check("compare table == CLI compare",
       md_starting(at, "## Comparison") == cli("compare", A.replace(" @ ", "@"), B.replace(" @ ", "@"), *DEFAULT))
 check("chart is drawn", len(at.get("vega_lite_chart")) == 1)
+check("league-mismatch warning (K2 vs K1)", any("리그가 다릅니다 (K2 vs K1)" in w.value for w in at.warning))
+
+# comparison warnings: no league data / small sample, same league (expected from CLI `show`)
+NO_DATA, SMALL = "Ahn Jae-Min @ FC Seoul", "Kim Ye-Sung @ Pohang Steelers"
+show_nd, show_sm = cli("show", NO_DATA.replace(" @ ", "@")), cli("show", SMALL.replace(" @ ", "@"))
+check("CLI: Ahn Jae-Min minutes unknown", "| League min | unknown |" in show_nd)
+mins_sm = next(l for l in show_sm.splitlines() if l.startswith("| League min |")).split("|")[2].strip()
+opts = sel[0].options
+check("selectbox label shows minutes", f"{NO_DATA} (K1, 23, 분 미상)" in opts
+      and any(o.startswith(f"{SMALL} (K1,") and o.endswith(f"리그 {mins_sm}분)") for o in opts))
+at2 = app()
+sel2 = [s for s in at2.selectbox if s.placeholder == "이름으로 검색"]
+sel2[0].set_value(NO_DATA)
+sel2[1].set_value(SMALL)
+at2.run()
+warns = [w.value for w in at2.warning]
+check("no-data player renders", not at2.exception, str(at2.exception))
+check("no-data warning", any(w.startswith(f"{NO_DATA}: 2026 리그 기록 없음") and "막대 없음" in w for w in warns),
+      str(warns))
+check("small-sample warning", any(w.startswith(f"{SMALL}: small sample (리그 {mins_sm}분") for w in warns), str(warns))
+check("no league warning for same league", not any("리그가 다릅니다" in w for w in warns), str(warns))
 
 # detail tab
 at.selectbox(key="detail").set_value(A).run()
