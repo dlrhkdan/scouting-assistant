@@ -8,6 +8,7 @@ Every number shown to the user comes from this script. Standard library only.
     python3 scout.py compare "Name@Team" "Name@Team" ...
     python3 scout.py show "Name@Team"
     python3 scout.py grades "Name@Team" ...
+    python3 scout.py similar "Name@Team" [--top N] [filters]
     python3 scout.py rate "Name@Team" --defending 7 [--speed N ...]
     python3 scout.py note "Name@Team" "text"
 """
@@ -15,7 +16,9 @@ import argparse
 import csv
 import datetime
 import os
+import math
 import re
+import statistics
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -57,6 +60,12 @@ GRADE_ATTRS = {
 }
 GRADE_POOL_MIN = 600
 MIN_CROSS_ATTEMPTS = 10  # below this, cross accuracy is left out of the crossing grade
+
+# Similar players: z-scores within each player's own league (pool = GRADE_POOL_MIN+ min),
+# distance = root mean square of z differences over metrics both players have.
+SIMILAR_METRICS = ["passes", "pass_acc", "crosses", "cross_acc", "tackles", "interceptions",
+                   "recoveries", "duels", "aerial"]
+SIMILAR_MIN_COMMON = 7
 
 
 def die(msg):
@@ -207,6 +216,38 @@ def stat_grades(players, p):
         else:
             out[attr] = (None, None, [], skipped)
     return out
+
+
+def league_zstats(players):
+    """{(league, metric): (mean, population sd)} over each league's grading pool."""
+    out = {}
+    for lg in ("K1", "K2"):
+        pool = grade_pool(players, lg)
+        for k in SIMILAR_METRICS:
+            vals = [v for v in (grade_value(q, k) for q in pool) if v is not None]
+            if len(vals) >= 2 and statistics.pstdev(vals) > 0:
+                out[(lg, k)] = (statistics.fmean(vals), statistics.pstdev(vals))
+    return out
+
+
+def zscore(p, k, zs):
+    v = grade_value(p, k)
+    st = zs.get((p["lg"], k))
+    if v is None or st is None:
+        return None
+    return (v - st[0]) / st[1]
+
+
+def similarity(a, b, zs):
+    """(rms distance, [(metric, z diff)]) over common metrics, or None if too few."""
+    diffs = []
+    for k in SIMILAR_METRICS:
+        za, zb = zscore(a, k, zs), zscore(b, k, zs)
+        if za is not None and zb is not None:
+            diffs.append((k, zb - za))
+    if len(diffs) < SIMILAR_MIN_COMMON:
+        return None
+    return math.sqrt(sum(d * d for _, d in diffs) / len(diffs)), diffs
 
 
 def fmt_rating(p, attr):
@@ -415,6 +456,60 @@ def cmd_grades(players, args):
     return lines, "grades_" + "_".join(slug(p["name"]) for p in ps)[:80]
 
 
+def cmd_similar(players, args):
+    target = resolve(players, args.player)
+    zs = league_zstats(players)
+    lines = [f"## Similar to {target['id']} ({target['lg']}) ({filter_desc(args)})", "",
+             f"> Statistical profile similarity, not a judgement of level. Each player's metrics are "
+             f"z-scores within their own league (pool: {GRADE_POOL_MIN}+ league min), so K1 and K2 "
+             f"players are compared by relative profile; league strength is not adjusted. "
+             f"Distance = root mean square of z differences over shared metrics "
+             f"(min {SIMILAR_MIN_COMMON} of {len(SIMILAR_METRICS)}); smaller = more similar.", ""]
+    if is_small(target, GRADE_POOL_MIN):
+        lines += [f"**Warning:** {target['id']} is {sample_flag(target, GRADE_POOL_MIN)} "
+                  f"({fmt_minutes(target)} league min); the profile is unreliable.", ""]
+    prof = []
+    for k in SIMILAR_METRICS:
+        z = zscore(target, k, zs)
+        prof.append([METRICS[k][0], fmt_metric(target, k), "-" if z is None else f"{z:+.2f}"])
+    lines += [f"### Profile: {target['id']} ({target['lg']})", ""]
+    lines += table(["Metric", "Value", f"z ({target['lg']})"], prof)
+    lines.append("")
+    if target["minutes"] is not None and "cross_acc" in SIMILAR_METRICS and grade_value(target, "cross_acc") is None \
+            and metric_value(target, "cross_acc") is not None:
+        lines += [f"Cross accuracy left out ({cross_attempts(target)} attempts < {MIN_CROSS_ATTEMPTS}).", ""]
+    cands = [p for p in apply_filters(players, args) if p["id"] != target["id"]]
+    for lg in ("K1", "K2"):
+        group = [p for p in cands if p["lg"] == lg]
+        if not group:
+            continue
+        small = [p for p in group if is_small(p, args.min_minutes)]
+        pool = group if args.include_small else [p for p in group if not is_small(p, args.min_minutes)]
+        scored, too_few = [], []
+        for p in pool:
+            r = similarity(target, p, zs)
+            (too_few.append(p) if r is None else scored.append((r[0], p, r[1])))
+        scored.sort(key=lambda x: (x[0], x[1]["id"]))
+        if args.top:
+            scored = scored[:args.top]
+        rows = []
+        for i, (dist, p, diffs) in enumerate(scored, 1):
+            by_gap = sorted(diffs, key=lambda x: abs(x[1]))
+            close = ", ".join(k for k, _ in by_gap[:2])
+            far = ", ".join(f"{k} {d:+.2f}" for k, d in by_gap[::-1][:2])
+            rows.append([i, p["id"], p["lg"], p["position"], kind_label(p), p["age"], fmt_minutes(p),
+                         f"{dist:.2f}", close, far, sample_flag(p, args.min_minutes)])
+        lines += [f"### Candidates in {lg}", ""]
+        lines += table(["#", "Player", "Lg", "Pos", "Type", "Age", "League min", "Distance",
+                        "Closest", "Most different (z vs target)", "Flag"], rows)
+        if small and not args.include_small:
+            lines += ["", f"Excluded as small sample (<{args.min_minutes} min): {len(small)} players"]
+        if too_few:
+            lines += ["", f"Too few shared metrics (<{SIMILAR_MIN_COMMON}): " + ", ".join(p["id"] for p in too_few)]
+        lines.append("")
+    return lines, f"similar_{slug(target['name'])}_{args.league}"
+
+
 def cmd_rate(players, args):
     p = resolve(players, args.player)
     new = {a: getattr(args, a) for a in RATING_ATTRS if getattr(args, a) is not None}
@@ -520,6 +615,9 @@ def main():
     note.add_argument("--date", help="YYYY-MM-DD (default: today)")
     grades = sub.add_parser("grades", parents=[common], help="stat grades (1-10) next to my ratings")
     grades.add_argument("players", nargs="+", metavar="Name@Team")
+    sim = sub.add_parser("similar", parents=[common], help="players with the closest stat profile, per league")
+    sim.add_argument("player", metavar="Name@Team")
+    sim.add_argument("--top", type=int, default=10)
     rate = sub.add_parser("rate", help="set my own ratings (1-10) in the CSV")
     rate.add_argument("player", metavar="Name@Team")
     for a in RATING_ATTRS:
@@ -538,7 +636,8 @@ def main():
         return
     if args.cmd == "compare" and len(args.players) < 2:
         die("compare needs at least two players.")
-    cmds = {"list": cmd_list, "rank": cmd_rank, "compare": cmd_compare, "show": cmd_show, "grades": cmd_grades}
+    cmds = {"list": cmd_list, "rank": cmd_rank, "compare": cmd_compare, "show": cmd_show, "grades": cmd_grades,
+            "similar": cmd_similar}
     lines, name = cmds[args.cmd](players, args)
     print("\n".join(lines))
     if args.save:

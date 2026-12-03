@@ -27,7 +27,7 @@ python3 scout.py --help
 python3 scout.py metrics
 ```
 
-하위 명령: `list`, `rank`, `compare`, `show`, `grades`, `rate`, `note`, `metrics`.
+하위 명령: `list`, `rank`, `compare`, `show`, `grades`, `similar`, `rate`, `note`, `metrics`.
 주요 필터: `--league K1|K2|all`, `--min-minutes 600`, `--include-small`, `--specialists`, `--side L|R`, `--max-age N`, `--save`.
 
 예시:
@@ -45,6 +45,9 @@ python3 scout.py show "Choi Woo-Jin@Jeonbuk Hyundai Motors FC"
 # 기록 등급(1–10)과 내 평점을 나란히 보기
 python3 scout.py grades "Choi Woo-Jin@Jeonbuk Hyundai Motors FC" "Kim Jae-Hyun@FC Anyang"
 
+# 검증된 선수와 기록 프로필이 비슷한 24세 이하 풀백 (리그별 상위 10명)
+python3 scout.py similar "Hwang Jae-Won@Daegu FC" --max-age 24
+
 # 내가 직접 본 선수에게 평점 입력 (1–10, 준 항목만 바뀜)
 python3 scout.py rate "Kim Jae-Hyun@FC Anyang" --defending 7 --crossing 6
 ```
@@ -52,6 +55,8 @@ python3 scout.py rate "Kim Jae-Hyun@FC Anyang" --defending 7 --crossing 6
 **기록 등급과 내 평점은 다릅니다.**
 - 기록 등급(`grades`, `show`): `scout.py`가 같은 리그 600분 이상 풀백 안에서 백분위를 계산해 1–10으로 바꾼 값입니다. buildup(패스/90, 패스 성공률), defending(태클·인터셉트·리커버리/90), crossing(크로스/90, 크로스 성공률. 시도 10회 이상일 때만) 세 항목만 있습니다. speed와 stamina는 데이터가 없어 등급이 없습니다. CSV에 저장하지 않습니다.
 - 내 평점(`rate`): 직접 본 선수에게만 제가 매기는 1–10점이고, CSV의 `rating_*` 칸에 저장됩니다.
+
+**비슷한 선수(`similar`)는 기록 프로필 유사도입니다.** 9개 지표(패스/90, 패스 성공률, 크로스/90, 크로스 성공률, 태클·인터셉트·리커버리/90, 경합 승률, 공중볼 승률)를 각 선수의 리그 안에서 z-점수로 바꾸고, 지표별 차이의 제곱평균제곱근(RMS)을 거리로 씁니다. 작을수록 비슷합니다. 결과는 리그별로 따로 나오고, 리그 수준 차이는 보정하지 않습니다. z-점수에는 성향과 수준이 함께 들어 있어서 순수한 플레이 스타일 비교는 아닙니다.
 
 선수는 `Name@Team` 형식으로 지정합니다. 같은 이름이 다른 클럽에 있을 수 있기 때문입니다.
 

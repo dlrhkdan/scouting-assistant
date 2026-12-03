@@ -22,6 +22,9 @@
 | N. 등급 검증이 오류를 잡는지 | 스크래치 복사본 2개: ① 등급식 `pct // 10` → `pct // 9`, ② 크로스 시도 기준 10 → 5. 각각 `python3 tests/check_grades.py` (저장소 파일은 수정하지 않음) | 둘 다 FAIL, exit=1 | ① `162/348 match - FAIL`, exit=1 (예: Kim Min-Woo @ Yongin FC crossing CSV ('9', '86.1') vs scout.py ('10', '86.1'))<br>② `246/348 match - FAIL`, exit=1 (예: 같은 선수 crossing ('9', '86.1') vs ('9', '86.2')) | 통과 |
 | O. `rate` 입력 | 스크래치 복사본에서 `rate "Kim Jae-Hyun@Anyang" --defending 7 --speed 8`, 이어서 `--defending 6`, `--crossing 11`, 값 없이 실행, `rate "Kim@Seoul" --speed 5` | 준 항목만 바뀌고 나머지 열 동일, 범위 밖·빈 입력·애매한 이름은 거부 | `speed: - -> 8`, `defending: - -> 7`, 이어서 `defending: 7 -> 6`. `--crossing 11`: `invalid choice: '11'`. 값 없음: `Give at least one rating`, exit=2. `Kim@Seoul`: `ambiguous` + 후보 2명. 1–26열 diff 없음, 바뀐 행은 해당 선수 1행. `check_data.py`: `PASS - 0 errors, 0 warnings` | 통과 |
 | P. C 재실행 (scout.py 변경 후) | `python3 tests/check_per90.py` | per-90 값 변화 없음 | `8/8 match - PASS`, exit=0 | 통과 |
+| Q. 비슷한 선수 독립 계산 (2026-12-03) | `python3 tests/check_similar.py`<br>(내부에서 기준 선수 4명에 대해 `python3 scout.py similar "<선수>" --top 0` 실행) | CSV에서 직접 계산한 후보 전체 목록(순서·거리)과 scout.py 출력이 일치, 기준 선수 본인은 목록에 없음, 같은 리그 A↔B 거리가 같음 | 8개 목록 모두 `OK` (예: `Hwang Jae-Won @ Daegu FC -> K2: 68 candidates OK (1st: Jang Yeong-Woo @ Suwon FC 0.52)`). 대칭: Hwang Jae-Won ↔ Lee Sang-Min `0.59 vs 0.59 OK`, Choi Woo-Jin ↔ Kim Jae-Hyun `0.74 vs 0.74 OK`. `Checks: 10, mismatches: 0 - PASS`, exit=0 | 통과 |
+| R. 비슷한 선수 검증이 오류를 잡는지 | 스크래치 복사본 2개: ① 모집단 표준편차 → 표본 표준편차, ② 거리 분모를 공통 지표 수 → 지표 9개 고정. 각각 `python3 tests/check_similar.py` (저장소 파일은 수정하지 않음) | 둘 다 FAIL, exit=1 | ① `Checks: 10, mismatches: 8 - FAIL`, exit=1<br>② `Checks: 10, mismatches: 8 - FAIL`, exit=1 | 통과 |
+| S. 기존 검증 재실행 (similar 추가 후) | `python3 tests/check_per90.py`<br>`python3 tests/check_grades.py` | 변화 없음 | `8/8 match - PASS`<br>`348/348 match - PASS` | 통과 |
 
 ## C 상세: tests/check_per90.py 출력
 

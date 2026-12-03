@@ -43,6 +43,7 @@ python3 scout.py compare "Name@Team" "Name@Team" ... [filters]
 python3 scout.py show    "Name@Team"
 python3 scout.py note    "Name@Team" "text" [--date YYYY-MM-DD]
 python3 scout.py grades  "Name@Team" ...
+python3 scout.py similar "Name@Team" [--top N] [filters]
 python3 scout.py rate    "Name@Team" [--speed N] [--buildup N] [--defending N] [--crossing N] [--stamina N]
 python3 scout.py metrics
 ```
@@ -56,12 +57,17 @@ don't change it); metric percentile with ties counted half; attribute = mean of 
 percentiles; grade = 1 + floor(pct/10), max 10. buildup = passes/90 + pass accuracy;
 defending = tackles/90 + interceptions/90 + recoveries/90; crossing = crosses/90 + cross
 accuracy (only with 10+ cross attempts). `rate` is run only when the user gives the values.
+Similar players (`similar`): 9 metrics (passes/90, pass acc, crosses/90, cross acc, tackles/90,
+interceptions/90, recoveries/90, duels %, aerial %), z-scores within each player's own league
+(pool 600+ min, population sd), distance = RMS of z differences over shared metrics (min 7).
+Results are listed per league. It is profile similarity, not level: say so when quoting it.
 Slash commands: `/compare`, `/report`, `/note` (in `.claude/commands/`).
 
 ## Verification
 
-After changing scout.py, run `python3 tests/check_per90.py` and `python3 tests/check_grades.py`
-(both recompute values from the CSV without importing scout.py; exit 1 on any mismatch). Record verification cases in
+After changing scout.py, run `python3 tests/check_per90.py`, `python3 tests/check_grades.py` and
+`python3 tests/check_similar.py` (all recompute values from the CSV without importing scout.py;
+exit 1 on any mismatch). Record verification cases in
 `docs/verification.md`, with actual results copied from command output only.
 
 ## Data notes (data/players.csv)
