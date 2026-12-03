@@ -1,6 +1,8 @@
-# Scouting Assistant — U24 Full-backs, K League 1 & 2
+# Scouting Assistant — Full-backs, K League 1 & 2 (U24 focus)
 
-Personal scouting assistant that runs inside Claude Code. No web app, no external API.
+Personal scouting assistant that runs inside Claude Code. No external API.
+Data covers all K League 1 & 2 full-backs as a baseline; the goal is finding U24
+prospects (`--max-age 24`).
 Reply to the user in Korean.
 
 ## Core rules
@@ -8,14 +10,17 @@ Reply to the user in Korean.
 1. **scout.py does all calculations** (compare, filter, rank, per-90). Never invent,
    estimate, or mentally compute numbers. Always run `python3 scout.py ...` and quote its output.
    If scout.py can't answer a question, say so and propose a change to scout.py.
-2. **Python standard library only** (`csv`, `argparse`, etc.). No pip installs, no pandas.
+2. **Python standard library only in scout.py** (`csv`, `argparse`, etc.). No pandas.
    Run with system `python3`; do not rely on `.venv/`.
+   Exception: the web UI (`app.py`) may use Streamlit. app.py only displays scout.py
+   results. It imports scout.py functions and never computes numbers itself.
 3. **Always label the league.** Every player in output shows `K1` or `K2`.
    Never mix K League 1 and K League 2 in one ranking silently — rank them separately
    by default, and if they are combined on request, keep the league column visible and say so.
-4. **Small sample.** Players with `league_minutes` below the threshold (default 600,
-   `--min-minutes`) are flagged `small sample` and excluded from rankings unless asked
-   (`--include-small`). Blank `league_minutes` counts as small sample (minutes unknown).
+4. **Sample size.**
+   - Below 600 min (`--min-minutes`): flagged `small sample`, excluded from rankings
+     unless `--include-small`. Blank `league_minutes` counts as small sample.
+   - 600–899 min: flagged `low minutes` (shown in rankings, but marked).
 5. **Primary position** = first entry in `position` (e.g. `CB/LB` → primary `CB`).
    - Specialists only: primary is LB, RB, LWB or RWB (`--specialists`).
    - Include converted players: any FB role anywhere in `position` (default).
@@ -41,7 +46,9 @@ python3 scout.py metrics
 ```
 Filters: `--league K1|K2|all`, `--min-minutes 600`, `--include-small`, `--specialists`,
 `--side L|R`, `--max-age N`, `--save` (writes to reports/).
-No composite score: rankings use one metric at a time. U24 means age 24 and under.
+Rankings use one metric at a time, except `role` scores. Role weights are defined in
+scout.py (user-chosen) and every role score output shows the per-metric breakdown
+next to the total. U24 means age 24 and under.
 Slash commands: `/compare`, `/report`, `/note` (in `.claude/commands/`).
 
 ## Verification
@@ -60,6 +67,11 @@ the CSV without importing scout.py; exits 1 on any mismatch). Record verificatio
   one against the other.
 - Percentages on tiny samples (e.g. 2/2 crosses = 100%) are unreliable; show the raw count
   next to the percentage.
-- `rating_*` columns are empty: reserved for the user's own ratings. Do not fill them.
+- `rating_*` columns hold the user's own ratings (1–10 per attribute), only for players
+  the user has actually watched, entered only via `scout.py rate`. Claude never fills,
+  estimates or suggests these values.
+- Stat-based grades (`scout.py grades`) are computed by scout.py from league percentiles
+  and are never written to the CSV. Always label them separately from the user's ratings.
+  speed and stamina have no source data, so they have no stat grade.
 - The `notes` column holds verification flags ("to verify", loans, contract ends).
   Surface relevant notes in reports; do not treat them as confirmed facts.
