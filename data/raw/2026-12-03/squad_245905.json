@@ -1,0 +1,239 @@
+{
+ "team_id": "245905",
+ "members": [
+  {
+   "id": "1881711",
+   "name": "Lee Jeong-Gyu",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "526462",
+   "name": "Kim Kyeong-Min",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1711655",
+   "name": "Kim Dong-Hwa",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1611217",
+   "name": "Lee Yoon-Sung",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1440077",
+   "name": "Jang Seok-Hwan",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "730782",
+   "name": "Lee Min-Ki",
+   "group": "defenders",
+   "positions": "LB,RB"
+  },
+  {
+   "id": "1074934",
+   "name": "Teun van Grunsven",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "431508",
+   "name": "Ahn Young-Kyu",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "925839",
+   "name": "Doo Hyeon-Seok",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1320963",
+   "name": "João Pedro",
+   "group": "defenders",
+   "positions": "LB,CB"
+  },
+  {
+   "id": "864453",
+   "name": "Lim Seung-Kyum",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1135926",
+   "name": "Kwon Sung-Yun",
+   "group": "defenders",
+   "positions": "RB,LB"
+  },
+  {
+   "id": "1909092",
+   "name": "Kim Yong-Hyeok",
+   "group": "defenders",
+   "positions": "CB,CM"
+  },
+  {
+   "id": "1909095",
+   "name": "Gong Bae-Hyeon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "828160",
+   "name": "Park Won-Jae",
+   "group": "defenders",
+   "positions": "LB,RB"
+  },
+  {
+   "id": "264065",
+   "name": "Min Sang-Gi",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1678855",
+   "name": "Bae Jin-Woo",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "925867",
+   "name": "Park Tae-Jun",
+   "group": "midfielders",
+   "positions": "CM,CDM,CAM"
+  },
+  {
+   "id": "1284499",
+   "name": "Emir Saitoski",
+   "group": "midfielders",
+   "positions": "RW"
+  },
+  {
+   "id": "307789",
+   "name": "Ju Se-Jong",
+   "group": "midfielders",
+   "positions": "CM,CDM,LM"
+  },
+  {
+   "id": "848101",
+   "name": "Ha Seung-Un",
+   "group": "midfielders",
+   "positions": "LM,RB,LB,LW"
+  },
+  {
+   "id": "520978",
+   "name": "Choi Kyoung-Rok",
+   "group": "midfielders",
+   "positions": "CM,ST,CAM"
+  },
+  {
+   "id": "1337196",
+   "name": "Yu Je-Ho",
+   "group": "midfielders",
+   "positions": "CM,CAM,CDM"
+  },
+  {
+   "id": "730830",
+   "name": "Kim Jong-Suk",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1945841",
+   "name": "Park Sung-Hyun",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "431899",
+   "name": "Lee Yong-Jick",
+   "group": "midfielders",
+   "positions": "CM,CB"
+  },
+  {
+   "id": "623019",
+   "name": "Shin Chang-Moo",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "1711654",
+   "name": "Kang Hui-Su",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "2076071",
+   "name": "Kim Woo-Jin",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1999291",
+   "name": "Ha-Jong Oh",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1909103",
+   "name": "Jung Gyu-Min",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1613276",
+   "name": "Moon Min-Seo",
+   "group": "midfielders",
+   "positions": "CM,CAM,ST,LM"
+  },
+  {
+   "id": "1650131",
+   "name": "Hong Yong-Jun",
+   "group": "midfielders",
+   "positions": "RM,RW"
+  },
+  {
+   "id": "275997",
+   "name": "Hólmbert Fridjónsson",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1440165",
+   "name": "Jung Ji-Hun",
+   "group": "attackers",
+   "positions": "LM,LW,ST,RM"
+  },
+  {
+   "id": "860921",
+   "name": "John Iredale",
+   "group": "attackers",
+   "positions": "ST,LW"
+  },
+  {
+   "id": "1613275",
+   "name": "Ahn Hyeok-Joo",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1681722",
+   "name": "Kim Yun-Ho",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "768613",
+   "name": "Adriel Ba Loua",
+   "group": "attackers",
+   "positions": "ST,RW,RM"
+  }
+ ]
+}

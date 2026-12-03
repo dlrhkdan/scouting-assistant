@@ -1,0 +1,191 @@
+{
+ "team_id": "1897657",
+ "members": [
+  {
+   "id": "504112",
+   "name": "Choi Yun-Kyum",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "606184",
+   "name": "Emanuel Novo",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "654194",
+   "name": "Hwang Sung-Min",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1611343",
+   "name": "Kim Min-Jun",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1440164",
+   "name": "Roh Hee-Dong",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "197738",
+   "name": "Kim Min-Woo",
+   "group": "defenders",
+   "positions": "LB,LWB,LM"
+  },
+  {
+   "id": "1136254",
+   "name": "Kang Sin-Myeong",
+   "group": "defenders",
+   "positions": "CB,LB"
+  },
+  {
+   "id": "1712373",
+   "name": "Cho Hyun-Woo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1232252",
+   "name": "Kwak Yun-Ho",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1440166",
+   "name": "Lim Hyeong-Jin",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1613071",
+   "name": "Kim Hyeon-Jun",
+   "group": "defenders",
+   "positions": "RB,CB,RWB,RM"
+  },
+  {
+   "id": "1999109",
+   "name": "Lee Jae-Hyung",
+   "group": "defenders",
+   "positions": "LWB"
+  },
+  {
+   "id": "827266",
+   "name": "Kim Han-Gil",
+   "group": "defenders",
+   "positions": "LB,LM,LWB"
+  },
+  {
+   "id": "433614",
+   "name": "Lim Chai-Min",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1232818",
+   "name": "Lee Jin-Seop",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1714846",
+   "name": "Lee Jae-Jun",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "308674",
+   "name": "Shin Jin-Ho",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "252615",
+   "name": "Choi Young-Jun",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1317235",
+   "name": "Cho Jae-Hun",
+   "group": "midfielders",
+   "positions": "LWB"
+  },
+  {
+   "id": "1714796",
+   "name": "Kim Jin-Ho",
+   "group": "midfielders",
+   "positions": "CAM,CM"
+  },
+  {
+   "id": "1440073",
+   "name": "Lee Kyu-Dong",
+   "group": "midfielders",
+   "positions": "CAM,LM"
+  },
+  {
+   "id": "1616667",
+   "name": "Kim Han-Seo",
+   "group": "midfielders",
+   "positions": "CM,CAM,CDM"
+  },
+  {
+   "id": "1612390",
+   "name": "Kim Dong-Min",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1080882",
+   "name": "Vitinho",
+   "group": "attackers",
+   "positions": "RW,LW"
+  },
+  {
+   "id": "193322",
+   "name": "Suk Hyun-Jun",
+   "group": "attackers",
+   "positions": "ST,LW"
+  },
+  {
+   "id": "890844",
+   "name": "Jardel",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1350400",
+   "name": "Gabriel Tigrão",
+   "group": "attackers",
+   "positions": "ST,RW,RM"
+  },
+  {
+   "id": "1682408",
+   "name": "Jin Tae-Ho",
+   "group": "attackers",
+   "positions": "LW,LM"
+  },
+  {
+   "id": "1232524",
+   "name": "Yu Dong-Gyu",
+   "group": "attackers",
+   "positions": "RW,ST"
+  },
+  {
+   "id": "1440062",
+   "name": "Choi Chi-Ung",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "828206",
+   "name": "Kim Bo-Sub",
+   "group": "attackers",
+   "positions": "LW"
+  }
+ ]
+}

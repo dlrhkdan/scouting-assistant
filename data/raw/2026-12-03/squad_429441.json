@@ -1,0 +1,221 @@
+{
+ "team_id": "429441",
+ "members": [
+  {
+   "id": "1299138",
+   "name": "Lee Young-Min",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "734941",
+   "name": "Kim Hyung-Geun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1836659",
+   "name": "Kim Hyeon-Yeop",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1836661",
+   "name": "Lee Sang-Hyeon",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1377053",
+   "name": "Kim Jong-Min",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "934713",
+   "name": "Patrick",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1054176",
+   "name": "Jeong Ho-Jin",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1109168",
+   "name": "Hong Sung-Wook",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "654132",
+   "name": "Baek Dong-Gyu",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1637666",
+   "name": "Lee Ye-Chan",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1326646",
+   "name": "Yu Seung-Hyeon",
+   "group": "defenders",
+   "positions": "RWB"
+  },
+  {
+   "id": "1481281",
+   "name": "Lee Jae-Won",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "2076075",
+   "name": "Sung Ye-Geon",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1659879",
+   "name": "Thiaguinho Santos",
+   "group": "midfielders",
+   "positions": "RM,LM,RWB"
+  },
+  {
+   "id": "212049",
+   "name": "Yoon Bit-Garam",
+   "group": "midfielders",
+   "positions": "CM,RW"
+  },
+  {
+   "id": "632482",
+   "name": "Kim Jong-Woo",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1116074",
+   "name": "Kim Sang-Jun",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1816708",
+   "name": "Sung Shin",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1090509",
+   "name": "Kazuki Takahashi",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "664541",
+   "name": "Yeo Bong-Hun",
+   "group": "midfielders",
+   "positions": "LM,RM"
+  },
+  {
+   "id": "734790",
+   "name": "An Tae-Hyun",
+   "group": "midfielders",
+   "positions": "LM,RM"
+  },
+  {
+   "id": "1187635",
+   "name": "Kim Seung-Bin",
+   "group": "midfielders",
+   "positions": "LW,CM,LM"
+  },
+  {
+   "id": "1037003",
+   "name": "Shin Jae-Won",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "654124",
+   "name": "Jo Seong-Jun",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1232374",
+   "name": "Kang Jae-Woo",
+   "group": "midfielders",
+   "positions": "LW"
+  },
+  {
+   "id": "1034531",
+   "name": "Park Jeong-In",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "670804",
+   "name": "Rodrigo Bassani",
+   "group": "attackers",
+   "positions": "RW,ST,LW"
+  },
+  {
+   "id": "1197318",
+   "name": "Galego",
+   "group": "attackers",
+   "positions": "LW,LM,RW,CAM"
+  },
+  {
+   "id": "1136079",
+   "name": "Kim Min-Jun",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1326652",
+   "name": "Kim Gyu-Min",
+   "group": "attackers",
+   "positions": "LM"
+  },
+  {
+   "id": "1233073",
+   "name": "Lee Eui-Hyung",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "307809",
+   "name": "Han Ji-Ho",
+   "group": "attackers",
+   "positions": "LW,ST"
+  },
+  {
+   "id": "1631647",
+   "name": "Kim Dong-Hyeon",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1907693",
+   "name": "Uh Dam",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1028037",
+   "name": "Vitor Gabriel",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1298518",
+   "name": "Gustavo Nescau",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

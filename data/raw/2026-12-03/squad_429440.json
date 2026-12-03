@@ -1,0 +1,227 @@
+{
+ "team_id": "429440",
+ "members": [
+  {
+   "id": "1655011",
+   "name": "Ryu Byeong-Hoon",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "2459054",
+   "name": "Jung Min-Jae",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1076897",
+   "name": "Kim Jeong-Hoon",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "197267",
+   "name": "Kim Da-Sol",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1712393",
+   "name": "Kim Sung-Dong",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1712378",
+   "name": "Kim Ji-Hoon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "468073",
+   "name": "Lee Chang-Yong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "431123",
+   "name": "Kim Young-Chan",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "848104",
+   "name": "Kang Ji-Hoon",
+   "group": "defenders",
+   "positions": "RB,RM,LB"
+  },
+  {
+   "id": "431124",
+   "name": "Kwon Kyung-Won",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "623013",
+   "name": "Kim Dong-Jin",
+   "group": "defenders",
+   "positions": "LB,LM,LWB,RB"
+  },
+  {
+   "id": "1907820",
+   "name": "Kim Jae-Hyun",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "623628",
+   "name": "Lee Tae-Hee",
+   "group": "defenders",
+   "positions": "RB,RM,RWB"
+  },
+  {
+   "id": "417818",
+   "name": "Danny Bakker",
+   "group": "defenders",
+   "positions": "CB,CM,CDM"
+  },
+  {
+   "id": "1326660",
+   "name": "Park Jong-Hyun",
+   "group": "defenders",
+   "positions": "CM"
+  },
+  {
+   "id": "117569",
+   "name": "Jeong Jun-Yeon",
+   "group": "defenders",
+   "positions": "CDM"
+  },
+  {
+   "id": "623920",
+   "name": "Joo Hyun-Woo",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1907817",
+   "name": "Kang Ji-Wan",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "783680",
+   "name": "Matheus Oliveira",
+   "group": "midfielders",
+   "positions": "CM,ST"
+  },
+  {
+   "id": "430842",
+   "name": "Kim Jung-Hyun",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1080552",
+   "name": "Han Ka-Ram",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1197508",
+   "name": "Branislav Knežević",
+   "group": "midfielders",
+   "positions": "CAM,CM,CDM"
+  },
+  {
+   "id": "197910",
+   "name": "Kim Bo-Kyung",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1135899",
+   "name": "Lee Jin-Yong",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1712390",
+   "name": "Jang Jung-Woo",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1132308",
+   "name": "Breno Herculano",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "522146",
+   "name": "Ivan Jukić",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1140204",
+   "name": "Airton Moisés",
+   "group": "attackers",
+   "positions": "LW,RW"
+  },
+  {
+   "id": "1460120",
+   "name": "Moon Seong-Woo",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1712386",
+   "name": "Park Jeong-Hun",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1249527",
+   "name": "Kim Un",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "925671",
+   "name": "Yu Jeong-Wan",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1149552",
+   "name": "Choi Geon-Joo",
+   "group": "attackers",
+   "positions": "RW,LW"
+  },
+  {
+   "id": "1689064",
+   "name": "Blaise Tsague",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1907823",
+   "name": "Kim Kang",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1907826",
+   "name": "Oh Hyeong-Jun",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1647584",
+   "name": "Chae Hyun-Woo",
+   "group": "attackers",
+   "positions": "RW,LW"
+  }
+ ]
+}

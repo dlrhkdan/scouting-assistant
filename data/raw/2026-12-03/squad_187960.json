@@ -1,0 +1,215 @@
+{
+ "team_id": "187960",
+ "members": [
+  {
+   "id": "1135961",
+   "name": "Park Jin-Sub",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "433492",
+   "name": "Park Ju-Won",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "828057",
+   "name": "Park Dae-Han",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "654206",
+   "name": "Lee Seung-Kyu",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "925528",
+   "name": "Lee Kwang-Jun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "925335",
+   "name": "Choi Jun-Hyeok",
+   "group": "defenders",
+   "positions": "CB,CM,CDM"
+  },
+  {
+   "id": "730673",
+   "name": "Go Tae-Won",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "732025",
+   "name": "Choi Kyu-Baek",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1999301",
+   "name": "Jang Hyun-Do",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1836899",
+   "name": "Kim Seong-Ju",
+   "group": "defenders",
+   "positions": "CB,CDM,CM"
+  },
+  {
+   "id": "828297",
+   "name": "Lee Sang-Yong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1999276",
+   "name": "Kwon Yong-Seung",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1679806",
+   "name": "Kang Kyo-Hoon",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1825789",
+   "name": "Jeong Ji-Hwang",
+   "group": "defenders",
+   "positions": "RM,RWB,RB"
+  },
+  {
+   "id": "1343222",
+   "name": "Cha Seung-Hyeon",
+   "group": "defenders",
+   "positions": "RWB,LB,RB,RM,LM"
+  },
+  {
+   "id": "828011",
+   "name": "Yoon Yong-Ho",
+   "group": "midfielders",
+   "positions": "LW"
+  },
+  {
+   "id": "1613167",
+   "name": "Her Dong-Min",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1232406",
+   "name": "Lee Ji-Hoon",
+   "group": "midfielders",
+   "positions": "LW"
+  },
+  {
+   "id": "1302709",
+   "name": "Koo Jong-Uk",
+   "group": "midfielders",
+   "positions": "CM,CDM,LW"
+  },
+  {
+   "id": "1135878",
+   "name": "Lee Ji-Seung",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1836911",
+   "name": "Jin Ui-Jun",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1612386",
+   "name": "Lee Dong-Hyeop",
+   "group": "midfielders",
+   "positions": "LM,LB,CM,LWB"
+  },
+  {
+   "id": "1337175",
+   "name": "Park Chang-Woo",
+   "group": "midfielders",
+   "positions": "RM,LM,RB,LB,LWB,CM,RWB"
+  },
+  {
+   "id": "1836912",
+   "name": "Ha Jae-Min",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1612385",
+   "name": "Lee Gyu-Min",
+   "group": "midfielders",
+   "positions": "RW,RM"
+  },
+  {
+   "id": "617023",
+   "name": "Bruno Lamas",
+   "group": "midfielders",
+   "positions": "CM,CAM,ST"
+  },
+  {
+   "id": "980601",
+   "name": "Lee Sang-Jun",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1337171",
+   "name": "Lee Jun-Ho",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "897327",
+   "name": "Aboubacar Toungara",
+   "group": "attackers",
+   "positions": "LW,ST,LM"
+  },
+  {
+   "id": "1135909",
+   "name": "An Chang-Min",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1836910",
+   "name": "Eo Eun-Gyul",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1766318",
+   "name": "Wu Jeong-Yeon",
+   "group": "attackers",
+   "positions": "ST,RW"
+  },
+  {
+   "id": "1696038",
+   "name": "Sarjani",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "362205",
+   "name": "Willyan",
+   "group": "attackers",
+   "positions": "LW,LM"
+  },
+  {
+   "id": "1195520",
+   "name": "Ivanildo Nhaga",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

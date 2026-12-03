@@ -1,0 +1,644 @@
+{
+ "id": 1652191,
+ "name": "Baek Ji-Ung",
+ "birthDate": "2004-08-29T00:00:00.000Z",
+ "primaryTeam": {
+  "teamId": 616212,
+  "teamName": "Seoul E-Land FC",
+  "onLoan": false,
+  "teamColors": {
+   "color": "#132E52",
+   "colorAlternate": "#02588e",
+   "colorAway": "#c79d2a",
+   "colorAwayAlternate": "#d3a835"
+  }
+ },
+ "playerInformation": [
+  {
+   "value": {
+    "numberValue": 188,
+    "key": null,
+    "fallback": "188 cm"
+   },
+   "title": "Height",
+   "translationKey": "height_sentencecase"
+  },
+  {
+   "value": {
+    "numberValue": 6,
+    "options": {},
+    "key": null,
+    "fallback": 6
+   },
+   "title": "Shirt",
+   "translationKey": "shirt"
+  },
+  {
+   "value": {
+    "numberValue": 22,
+    "options": {
+     "style": "unit",
+     "unit": "year",
+     "unitDisplay": "long"
+    },
+    "key": null,
+    "fallback": "22"
+   },
+   "title": "Age",
+   "translationKey": "age_sentencecase"
+  },
+  {
+   "value": {
+    "key": "both",
+    "fallback": "Both"
+   },
+   "title": "Preferred foot",
+   "translationKey": "preferred_foot"
+  },
+  {
+   "value": {
+    "key": null,
+    "fallback": "Korea Republic"
+   },
+   "title": "Country",
+   "translationKey": "country_sentencecase",
+   "icon": {
+    "type": "country",
+    "id": "KOR"
+   },
+   "countryCode": "KOR",
+   "nationalTeamId": 7804
+  },
+  {
+   "value": {
+    "numberValue": 179083,
+    "key": null,
+    "fallback": "€179.1k"
+   },
+   "title": "Market value",
+   "translationKey": "transfer_value"
+  }
+ ],
+ "positionDescription": {
+  "positions": [
+   {
+    "strPos": {
+     "label": "Right Back",
+     "key": "rightback"
+    },
+    "strPosShort": {
+     "label": "RB",
+     "key": "rightback_short"
+    },
+    "occurences": 2,
+    "position": "32",
+    "isMainPosition": false,
+    "pitchPositionData": {
+     "right": 0.83,
+     "top": 0.74,
+     "ratio": 0.2740740740740741
+    }
+   },
+   {
+    "strPos": {
+     "label": "Center Back",
+     "key": "centerback"
+    },
+    "strPosShort": {
+     "label": "CB",
+     "key": "centerback_short"
+    },
+    "occurences": 19,
+    "position": "33",
+    "isMainPosition": true,
+    "pitchPositionData": {
+     "right": 0.5,
+     "top": 0.74
+    }
+   },
+   {
+    "strPos": {
+     "label": "Defensive Midfielder",
+     "key": "centerdefensivemidfielder"
+    },
+    "strPosShort": {
+     "label": "DM",
+     "key": "centerdefensivemidfielder_short"
+    },
+    "occurences": 1,
+    "position": "64",
+    "isMainPosition": false,
+    "pitchPositionData": null
+   },
+   {
+    "strPos": {
+     "label": "Central Midfielder",
+     "key": "centermidfielder"
+    },
+    "strPosShort": {
+     "label": "CM",
+     "key": "centermidfielder_short"
+    },
+    "occurences": 4,
+    "position": "74",
+    "isMainPosition": false,
+    "pitchPositionData": {
+     "right": 0.5,
+     "top": 0.42,
+     "ratio": 0.34814814814814815
+    }
+   },
+   {
+    "strPos": {
+     "label": "Attacking Midfielder",
+     "key": "centerattackingmidfielder"
+    },
+    "strPosShort": {
+     "label": "AM",
+     "key": "centerattackingmidfielder_short"
+    },
+    "occurences": 1,
+    "position": "86",
+    "isMainPosition": false,
+    "pitchPositionData": null
+   }
+  ],
+  "primaryPosition": {
+   "label": "Center Back",
+   "key": "centerback"
+  },
+  "nonPrimaryPositions": [
+   {
+    "label": "Right Back",
+    "key": "rightback"
+   },
+   {
+    "label": "Central Midfielder",
+    "key": "centermidfielder"
+   }
+  ]
+ },
+ "mainLeague": {
+  "leagueId": 9116,
+  "leagueName": "K League 2",
+  "season": "2026",
+  "stats": [
+   {
+    "title": "Goals",
+    "localizedTitleId": "goals",
+    "value": 4
+   },
+   {
+    "title": "Assists",
+    "localizedTitleId": "assists",
+    "value": 2
+   },
+   {
+    "title": "Started",
+    "localizedTitleId": "player_started_matches",
+    "value": 27
+   },
+   {
+    "title": "Matches",
+    "localizedTitleId": "matches_uppercase",
+    "value": 31
+   },
+   {
+    "title": "Minutes played",
+    "localizedTitleId": "minutes_played",
+    "value": 2404
+   },
+   {
+    "title": "Rating",
+    "localizedTitleId": "rating",
+    "value": 7.14
+   },
+   {
+    "title": "Yellow cards",
+    "localizedTitleId": "yellow_cards",
+    "value": 4
+   },
+   {
+    "title": "Red cards",
+    "localizedTitleId": "red_cards",
+    "value": 0
+   }
+  ]
+ },
+ "statSeasons": [
+  {
+   "seasonName": "2026",
+   "tournaments": [
+    {
+     "name": "K League 2",
+     "tournamentId": 9116,
+     "entryId": "0-0",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2025",
+   "tournaments": [
+    {
+     "name": "K-League 2",
+     "tournamentId": 9116,
+     "entryId": "1-0",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2024",
+   "tournaments": [
+    {
+     "name": "K-League 2",
+     "tournamentId": 9116,
+     "entryId": "2-0",
+     "hasDeepStats": true
+    },
+    {
+     "name": "K-League 1 Qualification",
+     "tournamentId": 9422,
+     "entryId": "2-1",
+     "hasDeepStats": true
+    }
+   ]
+  }
+ ],
+ "statsSection": [
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "goals",
+     "per90": 0.14434643143544507,
+     "percentileRank": 100,
+     "percentileRankPer90": 96,
+     "statFormat": "number",
+     "statValue": "4",
+     "title": "Goals"
+    },
+    {
+     "localizedTitleId": "shots",
+     "per90": 0.39695268644747395,
+     "percentileRank": 76,
+     "percentileRankPer90": 45,
+     "statFormat": "number",
+     "statValue": "11",
+     "title": "Shots"
+    },
+    {
+     "localizedTitleId": "ShotsOnTarget",
+     "per90": 0.18043303929430632,
+     "percentileRank": 86,
+     "percentileRankPer90": 63,
+     "statFormat": "number",
+     "statValue": "5",
+     "title": "Shots on target"
+    },
+    {
+     "localizedTitleId": "headed_shots",
+     "per90": 0.18043303929430632,
+     "percentileRank": 73,
+     "percentileRankPer90": 45,
+     "statFormat": "number",
+     "statValue": "5",
+     "title": "Headed shots"
+    }
+   ],
+   "localizedTitleId": "shooting",
+   "title": "Shooting",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "assists",
+     "per90": 0.07217321571772253,
+     "percentileRank": 96,
+     "percentileRankPer90": 90,
+     "statFormat": "number",
+     "statValue": "2",
+     "title": "Assists"
+    },
+    {
+     "localizedTitleId": "successful_passes",
+     "per90": 54.85164394546913,
+     "percentileRank": 97,
+     "percentileRankPer90": 86,
+     "statFormat": "number",
+     "statValue": "1520",
+     "title": "Accurate passes"
+    },
+    {
+     "localizedTitleId": "successful_passes_accuracy",
+     "per90": 88.94090111176126,
+     "percentileRank": 90,
+     "percentileRankPer90": 90,
+     "statFormat": "percent",
+     "statValue": "88.9",
+     "title": "Pass accuracy"
+    },
+    {
+     "localizedTitleId": "long_balls_accurate",
+     "per90": 2.9591018444266237,
+     "percentileRank": 80,
+     "percentileRankPer90": 35,
+     "statFormat": "number",
+     "statValue": "82",
+     "title": "Accurate long balls"
+    },
+    {
+     "localizedTitleId": "long_ball_succeeeded_accuracy",
+     "per90": 55.4054054054054,
+     "percentileRank": 73,
+     "percentileRankPer90": 73,
+     "statFormat": "percent",
+     "statValue": "55.4",
+     "title": "Long ball accuracy"
+    },
+    {
+     "localizedTitleId": "chances_created",
+     "per90": 0.4330392943063352,
+     "percentileRank": 92,
+     "percentileRankPer90": 82,
+     "statFormat": "number",
+     "statValue": "12",
+     "title": "Chances created"
+    },
+    {
+     "localizedTitleId": "big_chance_created_team_title",
+     "per90": 0.03608660785886127,
+     "percentileRank": 77,
+     "percentileRankPer90": 80,
+     "statFormat": "number",
+     "statValue": "1",
+     "title": "Big chances created"
+    },
+    {
+     "localizedTitleId": "crosses_succeeeded",
+     "per90": 0.14434643143544507,
+     "percentileRank": 88,
+     "percentileRankPer90": 76,
+     "statFormat": "number",
+     "statValue": "4",
+     "title": "Successful crosses"
+    },
+    {
+     "localizedTitleId": "crosses_succeeeded_accuracy",
+     "per90": 25,
+     "percentileRank": 59,
+     "percentileRankPer90": 59,
+     "statFormat": "percent",
+     "statValue": "25.0",
+     "title": "Cross accuracy"
+    }
+   ],
+   "localizedTitleId": "passing",
+   "title": "Passing",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "dribbles_succeeded",
+     "per90": 0.18043303929430632,
+     "percentileRank": 89,
+     "percentileRankPer90": 70,
+     "statFormat": "number",
+     "statValue": "5",
+     "title": "Dribbles"
+    },
+    {
+     "localizedTitleId": "won_contest_subtitle",
+     "per90": 45.45454545454545,
+     "percentileRank": 63,
+     "percentileRankPer90": 63,
+     "statFormat": "percent",
+     "statValue": "45.5",
+     "title": "Dribbles success rate"
+    },
+    {
+     "localizedTitleId": "duel_won",
+     "per90": 5.4490777866880515,
+     "percentileRank": 97,
+     "percentileRankPer90": 90,
+     "statFormat": "number",
+     "statValue": "151",
+     "title": "Duels won"
+    },
+    {
+     "localizedTitleId": "duel_won_percent",
+     "per90": 62.396694214876035,
+     "percentileRank": 75,
+     "percentileRankPer90": 75,
+     "statFormat": "percent",
+     "statValue": "62.4",
+     "title": "Duels won %"
+    },
+    {
+     "localizedTitleId": "aerials_won",
+     "per90": 2.886928628708901,
+     "percentileRank": 97,
+     "percentileRankPer90": 83,
+     "statFormat": "number",
+     "statValue": "80",
+     "title": "Aerials won"
+    },
+    {
+     "localizedTitleId": "aerials_won_percent",
+     "per90": 67.22689075630252,
+     "percentileRank": 72,
+     "percentileRankPer90": 72,
+     "statFormat": "percent",
+     "statValue": "67.2",
+     "title": "Aerials won %"
+    },
+    {
+     "localizedTitleId": "touches",
+     "per90": 74.6271050521251,
+     "percentileRank": 97,
+     "percentileRankPer90": 87,
+     "statFormat": "number",
+     "statValue": "2068",
+     "title": "Touches"
+    },
+    {
+     "localizedTitleId": "touches_opp_box",
+     "per90": 0.7578187650360866,
+     "percentileRank": 85,
+     "percentileRankPer90": 59,
+     "statFormat": "number",
+     "statValue": "21",
+     "title": "Touches in opposition box"
+    },
+    {
+     "localizedTitleId": "dispossessed",
+     "per90": 0.1082598235765838,
+     "percentileRank": 22,
+     "percentileRankPer90": 56.99999999999999,
+     "statFormat": "number",
+     "statValue": "3",
+     "title": "Dispossessed"
+    },
+    {
+     "localizedTitleId": "fouls_won",
+     "per90": 0.6134723336006416,
+     "percentileRank": 76,
+     "percentileRankPer90": 43,
+     "statFormat": "number",
+     "statValue": "17",
+     "title": "Fouls won"
+    }
+   ],
+   "localizedTitleId": "possession",
+   "title": "Possession",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "defensive_actions",
+     "per90": 6.784282277465918,
+     "percentileRank": 88,
+     "percentileRankPer90": 42,
+     "statFormat": "number",
+     "statValue": "188",
+     "title": "Defensive actions"
+    },
+    {
+     "localizedTitleId": "matchstats.headers.tackles",
+     "per90": 1.768243785084202,
+     "percentileRank": 98,
+     "percentileRankPer90": 91,
+     "statFormat": "number",
+     "statValue": "49",
+     "title": "Tackles"
+    },
+    {
+     "localizedTitleId": "interceptions",
+     "per90": 1.082598235765838,
+     "percentileRank": 90,
+     "percentileRankPer90": 60,
+     "statFormat": "number",
+     "statValue": "30",
+     "title": "Interceptions"
+    },
+    {
+     "localizedTitleId": "blocked_shots",
+     "per90": 0.7578187650360866,
+     "percentileRank": 88,
+     "percentileRankPer90": 64,
+     "statFormat": "number",
+     "statValue": "21",
+     "title": "Blocked scoring attempt"
+    },
+    {
+     "localizedTitleId": "fouls",
+     "per90": 1.3712910986367282,
+     "percentileRank": 0,
+     "percentileRankPer90": 20,
+     "statFormat": "number",
+     "statValue": "38",
+     "title": "Fouls committed"
+    },
+    {
+     "localizedTitleId": "penalty_conceded_title",
+     "per90": 0.03608660785886127,
+     "percentileRank": 5,
+     "percentileRankPer90": 27,
+     "statFormat": "number",
+     "statValue": "1",
+     "title": "Penalties conceded"
+    },
+    {
+     "localizedTitleId": "recoveries",
+     "per90": 2.5260625501202885,
+     "percentileRank": 80,
+     "percentileRankPer90": 38,
+     "statFormat": "number",
+     "statValue": "70",
+     "title": "Recoveries"
+    },
+    {
+     "localizedTitleId": "poss_won_att_3rd_team_title",
+     "per90": 0.03608660785886127,
+     "percentileRank": 56.00000000000001,
+     "percentileRankPer90": 59,
+     "statFormat": "number",
+     "statValue": "1",
+     "title": "Possession won final 3rd"
+    },
+    {
+     "localizedTitleId": "dribbled_past",
+     "per90": 0.2526062550120289,
+     "percentileRank": 16,
+     "percentileRankPer90": 52,
+     "statFormat": "number",
+     "statValue": "7",
+     "title": "Dribbled past"
+    },
+    {
+     "localizedTitleId": "clearances",
+     "per90": 3.1756214915797916,
+     "percentileRank": 73,
+     "percentileRankPer90": 15,
+     "statFormat": "number",
+     "statValue": "88",
+     "title": "Clearances"
+    },
+    {
+     "localizedTitleId": "clean_sheet_team_title",
+     "per90": 0.18043303929430632,
+     "percentileRank": 75,
+     "percentileRankPer90": 51,
+     "statFormat": "number",
+     "statValue": "5",
+     "title": "Clean sheets"
+    },
+    {
+     "localizedTitleId": "goals_conceded_while_on_pitch",
+     "per90": 1.2630312750601442,
+     "percentileRank": 11,
+     "percentileRankPer90": 55.00000000000001,
+     "statFormat": "number",
+     "statValue": "35",
+     "title": "Goals conceded while on pitch"
+    }
+   ],
+   "localizedTitleId": "defending",
+   "title": "Defending",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "yellow_cards",
+     "per90": 0.14434643143544507,
+     "percentileRank": 12,
+     "percentileRankPer90": 52,
+     "statFormat": "number",
+     "statValue": "4",
+     "title": "Yellow cards"
+    },
+    {
+     "localizedTitleId": "red_cards",
+     "per90": 0,
+     "percentileRank": 100,
+     "percentileRankPer90": 100,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Red cards"
+    }
+   ],
+   "localizedTitleId": "discipline",
+   "title": "Discipline",
+   "type": "stat-values"
+  }
+ ]
+}

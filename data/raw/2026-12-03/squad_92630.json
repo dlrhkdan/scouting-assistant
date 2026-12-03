@@ -1,0 +1,221 @@
+{
+ "team_id": "92630",
+ "members": [
+  {
+   "id": "117181",
+   "name": "Kim Gi-Dong",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1337157",
+   "name": "Lim Jun-Sub",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "430823",
+   "name": "Gu Sung-Yun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1135919",
+   "name": "Baek Jong-Beom",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "623032",
+   "name": "Kang Hyeon-Mu",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1831839",
+   "name": "Yun Ki-Wook",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "848087",
+   "name": "Lee Sang-Min",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "852168",
+   "name": "Yazan Al Arab",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1054179",
+   "name": "Choi Jun",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1440075",
+   "name": "Ahn Jae-Min",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "730658",
+   "name": "Lee Han-Do",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "309496",
+   "name": "Kim Jin-Su",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "736516",
+   "name": "Juan Antonio",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1337096",
+   "name": "Park Seong-Hoon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "931837",
+   "name": "Park Soo-Il",
+   "group": "defenders",
+   "positions": "RB,LB"
+  },
+  {
+   "id": "1180668",
+   "name": "Hrvoje Babec",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "828044",
+   "name": "Lee Seung-Mo",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1636117",
+   "name": "Jeong Hyeon-Woo",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "2195874",
+   "name": "Jung Ha-Won",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1908986",
+   "name": "Ko Pil-Gwan",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "2001741",
+   "name": "Kim Min-Jun",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "438899",
+   "name": "Moon Seon-Min",
+   "group": "midfielders",
+   "positions": "CAM,ST,LM,RM"
+  },
+  {
+   "id": "1109167",
+   "name": "Paik Sang-Hoon",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1729376",
+   "name": "Kim Jee-Won",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1440100",
+   "name": "Hwang Do-Yun",
+   "group": "midfielders",
+   "positions": "CM,CDM,CAM"
+  },
+  {
+   "id": "1902396",
+   "name": "Son Jeong-Beom",
+   "group": "midfielders",
+   "positions": "CM,ST"
+  },
+  {
+   "id": "2159647",
+   "name": "Shin Ji-Seop",
+   "group": "midfielders",
+   "positions": "LB"
+  },
+  {
+   "id": "1337097",
+   "name": "Park Jang Han-Gyeol",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "734965",
+   "name": "Jeong Seung-Won",
+   "group": "attackers",
+   "positions": "RW,RM"
+  },
+  {
+   "id": "796751",
+   "name": "Patryk Klimala",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1047931",
+   "name": "Anderson Oliveira",
+   "group": "attackers",
+   "positions": "LW,LM,ST,RW,RM,CAM"
+  },
+  {
+   "id": "643447",
+   "name": "Leonardo Ruiz",
+   "group": "attackers",
+   "positions": "ST,CAM"
+  },
+  {
+   "id": "848097",
+   "name": "Cho Young-Wook",
+   "group": "attackers",
+   "positions": "ST,CAM"
+  },
+  {
+   "id": "1041907",
+   "name": "Cheon Seong-Hoon",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1844485",
+   "name": "Jeong Hyeon-Ung",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1710585",
+   "name": "Gbato Seloh Samuel",
+   "group": "attackers",
+   "positions": "RM"
+  }
+ ]
+}

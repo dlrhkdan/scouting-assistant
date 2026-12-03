@@ -1,0 +1,203 @@
+{
+ "team_id": "6614",
+ "members": [
+  {
+   "id": "2382687",
+   "name": "Kim Hae-Woon",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1039705",
+   "name": "Lee Gwang-Yeon",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1232378",
+   "name": "Jeong Myeong-Jae",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1836872",
+   "name": "Ahn Jae-Min",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1836868",
+   "name": "Yoo Min-Jun",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "941712",
+   "name": "Venício",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1712417",
+   "name": "Yu Sun",
+   "group": "defenders",
+   "positions": "CB,LB"
+  },
+  {
+   "id": "1136199",
+   "name": "Lee Sang-Min",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "307817",
+   "name": "Jung Seung-Yong",
+   "group": "defenders",
+   "positions": "LB,LM,CB"
+  },
+  {
+   "id": "828010",
+   "name": "You Ju-An",
+   "group": "defenders",
+   "positions": "RB,CM,RWB,RM"
+  },
+  {
+   "id": "2001693",
+   "name": "Shun Kudo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "2001692",
+   "name": "Kwon Byeong-Jun",
+   "group": "defenders",
+   "positions": "RM,RB"
+  },
+  {
+   "id": "2470137",
+   "name": "Kim Cha-Nil",
+   "group": "defenders",
+   "positions": "RWB"
+  },
+  {
+   "id": "2001694",
+   "name": "Kim Young-Han",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "828002",
+   "name": "Lee Ji-Hun",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1836873",
+   "name": "Hwang Seok-Ki",
+   "group": "midfielders",
+   "positions": "RM,LM,LWB"
+  },
+  {
+   "id": "833653",
+   "name": "Rodrigo",
+   "group": "midfielders",
+   "positions": "ST,RM,LM"
+  },
+  {
+   "id": "1626130",
+   "name": "Lee Jun-Sang",
+   "group": "midfielders",
+   "positions": "LM,LWB,RW"
+  },
+  {
+   "id": "1508439",
+   "name": "Elionay",
+   "group": "midfielders",
+   "positions": "CM,CB,CDM"
+  },
+  {
+   "id": "1807413",
+   "name": "Ryu Jun-Sun",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1836866",
+   "name": "Park Byeong-Gyu",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1572148",
+   "name": "Yang Tae-Yang",
+   "group": "midfielders",
+   "positions": "LM,LWB"
+  },
+  {
+   "id": "2459075",
+   "name": "Lee Su-Yoon",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1430798",
+   "name": "Lee Jae-Wook",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1308399",
+   "name": "Ryoji Fujimori",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1233502",
+   "name": "Hong Chang-Beom",
+   "group": "attackers",
+   "positions": "CM"
+  },
+  {
+   "id": "828202",
+   "name": "Lee Jeong-Bin",
+   "group": "attackers",
+   "positions": "RM,RW,LW"
+  },
+  {
+   "id": "1462813",
+   "name": "Paul Villero",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1755669",
+   "name": "Kim Min-Jae",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1114442",
+   "name": "Park Sang-Hyeok",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "925333",
+   "name": "Yun Min-Ho",
+   "group": "attackers",
+   "positions": "ST,LW"
+  },
+  {
+   "id": "2341268",
+   "name": "Kim Jih-Yuk",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "2143653",
+   "name": "Jeon Min-Gyu",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "league_id": 9116,
+ "season": "2026",
+ "teams": {
+  "88517": {
+   "name": "Suwon Samsung Bluewings",
+   "url": "/teams/88517/overview/suwon-samsung-bluewings"
+  },
+  "187951": {
+   "name": "Suwon FC",
+   "url": "/teams/187951/overview/suwon-fc"
+  },
+  "616212": {
+   "name": "Seoul E-Land FC",
+   "url": "/teams/616212/overview/seoul-e-land-fc"
+  },
+  "133897": {
+   "name": "Daegu FC",
+   "url": "/teams/133897/overview/daegu-fc"
+  },
+  "739800": {
+   "name": "Hwaseong FC",
+   "url": "/teams/739800/overview/hwaseong-fc"
+  },
+  "6092": {
+   "name": "Busan I'Park",
+   "url": "/teams/6092/overview/busan-ipark"
+  },
+  "429442": {
+   "name": "Chungnam Asan FC",
+   "url": "/teams/429442/overview/chungnam-asan-fc"
+  },
+  "833649": {
+   "name": "Gimpo FC",
+   "url": "/teams/833649/overview/gimpo-fc"
+  },
+  "6614": {
+   "name": "Seongnam FC",
+   "url": "/teams/6614/overview/seongnam-fc"
+  },
+  "133899": {
+   "name": "Gyeongnam FC",
+   "url": "/teams/133899/overview/gyeongnam-fc"
+  },
+  "739803": {
+   "name": "Paju Frontier",
+   "url": "/teams/739803/overview/paju-frontier"
+  },
+  "187960": {
+   "name": "Cheonan City",
+   "url": "/teams/187960/overview/cheonan-city"
+  },
+  "833651": {
+   "name": "Cheongju FC",
+   "url": "/teams/833651/overview/cheongju-fc"
+  },
+  "1897657": {
+   "name": "Yongin FC",
+   "url": "/teams/1897657/overview/yongin-fc"
+  },
+  "821875": {
+   "name": "Ansan Greeners",
+   "url": "/teams/821875/overview/ansan-greeners"
+  },
+  "109377": {
+   "name": "Jeonnam Dragons",
+   "url": "/teams/109377/overview/jeonnam-dragons"
+  },
+  "187953": {
+   "name": "Gimhae FC 2008",
+   "url": "/teams/187953/overview/gimhae-fc-2008"
+  }
+ }
+}

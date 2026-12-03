@@ -1,0 +1,227 @@
+{
+ "team_id": "739803",
+ "members": [
+  {
+   "id": "1207584",
+   "name": "Gerard Nus",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "307920",
+   "name": "Ryu Won-Woo",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1779226",
+   "name": "Kim Min-Seung",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "2001701",
+   "name": "Hwang Jun-Mo",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1835586",
+   "name": "Yeom Kyung-Min",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1087177",
+   "name": "Kim Min-Sung",
+   "group": "defenders",
+   "positions": "LB,RB"
+  },
+  {
+   "id": "828060",
+   "name": "Kim Hyun-Tae",
+   "group": "defenders",
+   "positions": "CB,CM"
+  },
+  {
+   "id": "1149617",
+   "name": "Sim Min-Yong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1440148",
+   "name": "Jeon Hyeon-Byung",
+   "group": "defenders",
+   "positions": "CB,RB"
+  },
+  {
+   "id": "1840891",
+   "name": "Park Su-Bin",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1836920",
+   "name": "Lee Min-Ki",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1135943",
+   "name": "Lee Yeon-gyu",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1356325",
+   "name": "Julián Bonilla",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "2001700",
+   "name": "Noh Seung-Ik",
+   "group": "defenders",
+   "positions": "RB,RWB"
+  },
+  {
+   "id": "1999306",
+   "name": "Seo Jung-Hyun",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "2382682",
+   "name": "Jang Ha-Yun",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "848103",
+   "name": "Kim Min-Ho",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1573123",
+   "name": "Lee Taek-Geun",
+   "group": "defenders",
+   "positions": "LB,LWB,RB"
+  },
+  {
+   "id": "1644464",
+   "name": "Jeon Yu-Sang",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "792080",
+   "name": "Walterson",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "940691",
+   "name": "Choi Bum-Kyung",
+   "group": "midfielders",
+   "positions": "CM,CDM,CAM"
+  },
+  {
+   "id": "557888",
+   "name": "Jafar Arias",
+   "group": "midfielders",
+   "positions": "CAM"
+  },
+  {
+   "id": "1440082",
+   "name": "Seo Dong-Han",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "734953",
+   "name": "Hong Jeong-Woon",
+   "group": "midfielders",
+   "positions": "CDM,CM,CB"
+  },
+  {
+   "id": "770244",
+   "name": "Luke Amos",
+   "group": "midfielders",
+   "positions": "CM,RW,CAM"
+  },
+  {
+   "id": "2001706",
+   "name": "Choi Sang-Yoon",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "2001699",
+   "name": "Lee Chan-Ho",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1999310",
+   "name": "Lee Dong-Yeol",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1042269",
+   "name": "Lee Joon-Suk",
+   "group": "attackers",
+   "positions": "LW,RW,LM,CM"
+  },
+  {
+   "id": "2001749",
+   "name": "Choi Won-Rok",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1440058",
+   "name": "Lee Dae-Kwang",
+   "group": "attackers",
+   "positions": "ST,CAM,LW"
+  },
+  {
+   "id": "1067161",
+   "name": "Lee Je-Ho",
+   "group": "attackers",
+   "positions": "ST,CM,RW,LW"
+  },
+  {
+   "id": "1958671",
+   "name": "Yu Jae-Jun",
+   "group": "attackers",
+   "positions": "RM,RW,LW,CM,CDM"
+  },
+  {
+   "id": "1612406",
+   "name": "Sung Jin-Young",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1609606",
+   "name": "Julio Báez",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1132901",
+   "name": "Jun-Hyuk Ahn",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "200917",
+   "name": "Borja Bastón",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

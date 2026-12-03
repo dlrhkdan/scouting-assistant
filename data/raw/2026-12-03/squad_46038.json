@@ -1,0 +1,173 @@
+{
+ "team_id": "46038",
+ "members": [
+  {
+   "id": "1136248",
+   "name": "Chung Jung-Yong",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1026730",
+   "name": "Lee Ju-Hyun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "848068",
+   "name": "Song Bum-Keun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "623910",
+   "name": "Kim Young-Bin",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "730745",
+   "name": "Yeon Je-Un",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1326507",
+   "name": "Cho Wi-Je",
+   "group": "defenders",
+   "positions": "CB,RB"
+  },
+  {
+   "id": "468826",
+   "name": "Park Ji-Soo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1575997",
+   "name": "Kim Ha-Jun",
+   "group": "defenders",
+   "positions": "LB,CB"
+  },
+  {
+   "id": "252178",
+   "name": "Kim Tae-Hwan",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1836913",
+   "name": "Lee Sang-Myung",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1440173",
+   "name": "Choi Woo-Jin",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "947492",
+   "name": "Kim Tae-Hyun",
+   "group": "defenders",
+   "positions": "RB,LB"
+  },
+  {
+   "id": "1232942",
+   "name": "Jeon Byung-Kwan",
+   "group": "midfielders",
+   "positions": "RM,RW"
+  },
+  {
+   "id": "1026783",
+   "name": "Maeng Seong-Ung",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "1364202",
+   "name": "Kang Sang-Yoon",
+   "group": "midfielders",
+   "positions": "CAM,CM"
+  },
+  {
+   "id": "632709",
+   "name": "João Gamboa",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "622993",
+   "name": "Lee Yeong-Jae",
+   "group": "midfielders",
+   "positions": "CM,CDM,CAM"
+  },
+  {
+   "id": "1436321",
+   "name": "Dodô",
+   "group": "midfielders",
+   "positions": "CAM,RW"
+  },
+  {
+   "id": "622980",
+   "name": "Kim Jin-Gyu",
+   "group": "midfielders",
+   "positions": "CDM,CAM,CM"
+  },
+  {
+   "id": "828272",
+   "name": "Lee Dong-Jun",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1173651",
+   "name": "Tiago Orobó",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "848098",
+   "name": "Lee Seung-Woo",
+   "group": "attackers",
+   "positions": "LW,CAM"
+  },
+  {
+   "id": "926374",
+   "name": "Kim Seung-Sub",
+   "group": "attackers",
+   "positions": "LW,RW,LM"
+  },
+  {
+   "id": "310783",
+   "name": "Patrick Twumasi",
+   "group": "attackers",
+   "positions": "CAM"
+  },
+  {
+   "id": "1169354",
+   "name": "Gytis Paulauskas",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1669646",
+   "name": "Italo",
+   "group": "attackers",
+   "positions": "LW,ST"
+  },
+  {
+   "id": "1063377",
+   "name": "Andrea Compagno",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1060635",
+   "name": "Bruno Mota",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

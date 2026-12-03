@@ -1,0 +1,191 @@
+{
+ "team_id": "6092",
+ "members": [
+  {
+   "id": "1175328",
+   "name": "Jo Sung-Hwan",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "734940",
+   "name": "Koo Sang-Min",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1836876",
+   "name": "Kim Yoo-Rae",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "937421",
+   "name": "Park Ji-Min",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1999303",
+   "name": "Song An-Ton",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "2129701",
+   "name": "Otabek Ahadov",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1326612",
+   "name": "Cho Dong-Jae",
+   "group": "defenders",
+   "positions": "LB,CB"
+  },
+  {
+   "id": "526424",
+   "name": "Woo Joo-Seong",
+   "group": "defenders",
+   "positions": "RB,CB"
+  },
+  {
+   "id": "623892",
+   "name": "Ahn Hyun-Beom",
+   "group": "defenders",
+   "positions": "RB,RM"
+  },
+  {
+   "id": "1440138",
+   "name": "Jeon Sung-Jin",
+   "group": "defenders",
+   "positions": "LB,LM"
+  },
+  {
+   "id": "1232215",
+   "name": "Kim Hee-Seung",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1825792",
+   "name": "Choi Dong-Ryeol",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1999287",
+   "name": "Kwon Jun-Seong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "730755",
+   "name": "Jang Ho-Ik",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "735020",
+   "name": "Lee Dong-Su",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1653513",
+   "name": "Xavier",
+   "group": "midfielders",
+   "positions": "CM,ST"
+  },
+  {
+   "id": "619682",
+   "name": "Kim Min-Hyeok",
+   "group": "midfielders",
+   "positions": "CM,ST"
+  },
+  {
+   "id": "1187050",
+   "name": "Gabriel Honório",
+   "group": "midfielders",
+   "positions": "RM,ST,RW"
+  },
+  {
+   "id": "1816707",
+   "name": "Kim Hyun-Min",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1655688",
+   "name": "Kim Dong-Wook",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "1646663",
+   "name": "Son Hwi",
+   "group": "midfielders",
+   "positions": "LM,LW"
+  },
+  {
+   "id": "1440170",
+   "name": "Kim Se-Hoon",
+   "group": "midfielders",
+   "positions": "RM,LW,RW,LM"
+  },
+  {
+   "id": "1999288",
+   "name": "Kim Dong-Yoon",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1999292",
+   "name": "Park Hye-Seong",
+   "group": "midfielders",
+   "positions": "CM,LM"
+  },
+  {
+   "id": "1531952",
+   "name": "Son Jun-Seok",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "623018",
+   "name": "Kim Jin-Hyuk",
+   "group": "attackers",
+   "positions": "ST,CB"
+  },
+  {
+   "id": "1026998",
+   "name": "Kim Chan",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1658906",
+   "name": "Baek Ga-On",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1999304",
+   "name": "Lee Ho-Jin",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1791392",
+   "name": "Gutemberg",
+   "group": "attackers",
+   "positions": "RW,RM"
+  },
+  {
+   "id": "1362852",
+   "name": "Cristian Renato",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

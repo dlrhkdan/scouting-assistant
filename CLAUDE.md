@@ -59,10 +59,15 @@ the CSV without importing scout.py; exits 1 on any mismatch). Record verificatio
 
 ## Data notes (data/players.csv)
 
-- Source: FotMob, `as_of_date` per row. Counting stats are season totals; per-90 values
-  are computed by scout.py from `league_minutes`.
-- 4 rows have blank `league_minutes` (stats are from other competitions or missing) —
-  never mix those stats into league comparisons.
+- Source: FotMob, `as_of_date` per row (all rows 2026-12-03). Collected with
+  `python3 tools/fetch_fotmob.py` (writes `data/fetched_<date>.csv`, raw extracts in
+  `data/raw/<date>/`; never edits players.csv). Check with `python3 tests/check_data.py`.
+  Counting stats are 2026 league season totals; per-90 values are computed by scout.py
+  from `league_minutes`.
+- 8 rows have blank `league_minutes` (no 2026 league stats on FotMob) — they count as
+  small sample and are never ranked.
+- Notes starting `(10-27 note)` are from the Project 1 data (as of 2026-10-27); they may
+  be outdated.
 - `duels_won_pct` (overall) and `ground_duels_won_pct` are different metrics. Never compare
   one against the other.
 - Percentages on tiny samples (e.g. 2/2 crosses = 100%) are unreliable; show the raw count

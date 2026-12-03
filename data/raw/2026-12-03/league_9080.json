@@ -1,0 +1,54 @@
+{
+ "league_id": 9080,
+ "season": "2026",
+ "teams": {
+  "92630": {
+   "name": "FC Seoul",
+   "url": "/teams/92630/overview/fc-seoul"
+  },
+  "133896": {
+   "name": "Ulsan HD FC",
+   "url": "/teams/133896/overview/ulsan-hd-fc"
+  },
+  "133900": {
+   "name": "Daejeon Hana Citizen",
+   "url": "/teams/133900/overview/daejeon-hana-citizen"
+  },
+  "46038": {
+   "name": "Jeonbuk Hyundai Motors FC",
+   "url": "/teams/46038/overview/jeonbuk-hyundai-motors-fc"
+  },
+  "164734": {
+   "name": "Gangwon FC",
+   "url": "/teams/164734/overview/gangwon-fc"
+  },
+  "133895": {
+   "name": "Incheon United",
+   "url": "/teams/133895/overview/incheon-united"
+  },
+  "133898": {
+   "name": "Jeju SK",
+   "url": "/teams/133898/overview/jeju-sk"
+  },
+  "429440": {
+   "name": "FC Anyang",
+   "url": "/teams/429440/overview/fc-anyang"
+  },
+  "109373": {
+   "name": "Pohang Steelers",
+   "url": "/teams/109373/overview/pohang-steelers"
+  },
+  "133901": {
+   "name": "Gimcheon Sangmu",
+   "url": "/teams/133901/overview/gimcheon-sangmu"
+  },
+  "429441": {
+   "name": "Bucheon FC 1995",
+   "url": "/teams/429441/overview/bucheon-fc-1995"
+  },
+  "245905": {
+   "name": "Gwangju FC",
+   "url": "/teams/245905/overview/gwangju-fc"
+  }
+ }
+}

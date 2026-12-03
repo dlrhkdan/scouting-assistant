@@ -1,0 +1,203 @@
+{
+ "team_id": "821875",
+ "members": [
+  {
+   "id": "433077",
+   "name": "Lee Seung-Bin",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1039703",
+   "name": "Kim Do-Dam",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1999309",
+   "name": "Kim Min-Jae",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "622139",
+   "name": "Jang Hyun-Soo",
+   "group": "defenders",
+   "positions": "LM,LWB,LB,CB,RWB,LW,RB"
+  },
+  {
+   "id": "431324",
+   "name": "Yeon Jei-Min",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1836890",
+   "name": "Yeon Eung-Bin",
+   "group": "defenders",
+   "positions": "CB,CM"
+  },
+  {
+   "id": "1197246",
+   "name": "Milan Obradović",
+   "group": "defenders",
+   "positions": "CB,LB"
+  },
+  {
+   "id": "2001678",
+   "name": "Song Beom",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1613068",
+   "name": "Rim Ji-Min",
+   "group": "defenders",
+   "positions": "RWB,RB,RM,CM"
+  },
+  {
+   "id": "1165208",
+   "name": "Tim Hartzell",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "2001679",
+   "name": "Lee Hyo-Jun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1616665",
+   "name": "Lee Gyu-Bin",
+   "group": "defenders",
+   "positions": "LM"
+  },
+  {
+   "id": "1970966",
+   "name": "Kang Dong-Hyun",
+   "group": "midfielders",
+   "positions": "RM,LWB,CM,RWB,LB"
+  },
+  {
+   "id": "1337177",
+   "name": "Park Kyu-Min",
+   "group": "midfielders",
+   "positions": "CM,LWB,LB"
+  },
+  {
+   "id": "516342",
+   "name": "Ryu Seung-Woo",
+   "group": "midfielders",
+   "positions": "CM,LM"
+  },
+  {
+   "id": "1027079",
+   "name": "Jeong Hyun-Woo",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1410127",
+   "name": "Kim Geon-Oh",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "2001682",
+   "name": "Park Jun-Hyeok",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1835550",
+   "name": "Jin Ho-Jin",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "255228",
+   "name": "Cho Ji-Hun",
+   "group": "midfielders",
+   "positions": "CM,CB,CDM"
+  },
+  {
+   "id": "1544152",
+   "name": "Kim Jung-Hyun",
+   "group": "midfielders",
+   "positions": "CM,ST,RM"
+  },
+  {
+   "id": "2001677",
+   "name": "Choi Dan",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "2001675",
+   "name": "Do Seung-Woo",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1244639",
+   "name": "Machop Chol",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1408130",
+   "name": "Gabriel Lima",
+   "group": "attackers",
+   "positions": "ST,LW,LM"
+  },
+  {
+   "id": "1729377",
+   "name": "Jeong Geon-Wook",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1337173",
+   "name": "Park Chae-Jun",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1732631",
+   "name": "Ryu Seung-Wan",
+   "group": "attackers",
+   "positions": "RM"
+  },
+  {
+   "id": "1711650",
+   "name": "Lee Jae-Hwan",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1999311",
+   "name": "Lee Jun-Han",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "2001690",
+   "name": "Kim Baek-Min",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1533779",
+   "name": "Marlon Maranhão",
+   "group": "attackers",
+   "positions": "RW,RM,ST"
+  },
+  {
+   "id": "306233",
+   "name": "Kim In-Sung",
+   "group": "attackers",
+   "positions": "LW,LM,RW"
+  }
+ ]
+}

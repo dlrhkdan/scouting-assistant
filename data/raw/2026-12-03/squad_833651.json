@@ -1,0 +1,203 @@
+{
+ "team_id": "833651",
+ "members": [
+  {
+   "id": "586702",
+   "name": "Rui Quinta",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "526729",
+   "name": "No Dong-Geon",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1026933",
+   "name": "Cho Sung-Hoon",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1326603",
+   "name": "Cho Seong-Been",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "2028140",
+   "name": "Gong Tae-Yoon",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1337180",
+   "name": "Lee Seung-Hwan",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1135941",
+   "name": "Jo Yun-Seong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1337179",
+   "name": "Bak Keon-Woo",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "730786",
+   "name": "Jo Ju-Yeong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "245530",
+   "name": "Yun Suk-Young",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1177746",
+   "name": "Bandeira",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1836691",
+   "name": "Kim Yun-Hwan",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1613072",
+   "name": "Park Jin-Young",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1149619",
+   "name": "Kang Eui-Bin",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1135946",
+   "name": "Lee Kang-Han",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "949000",
+   "name": "Lee Chang-Hoon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "523742",
+   "name": "Kim Seon-Min",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "303266",
+   "name": "Paik Sung-Dong",
+   "group": "midfielders",
+   "positions": "CAM,CM,LW"
+  },
+  {
+   "id": "1245841",
+   "name": "Heo Seung-Chan",
+   "group": "midfielders",
+   "positions": "CM,CAM,CDM"
+  },
+  {
+   "id": "1486606",
+   "name": "Lee Dong-Won",
+   "group": "midfielders",
+   "positions": "CAM"
+  },
+  {
+   "id": "1613166",
+   "name": "Min Ji-Hoon",
+   "group": "midfielders",
+   "positions": "CAM,LM,RM"
+  },
+  {
+   "id": "1439994",
+   "name": "Jeong Jin-Woo",
+   "group": "midfielders",
+   "positions": "CM,CAM"
+  },
+  {
+   "id": "2001704",
+   "name": "Ju Na-Moo",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "522640",
+   "name": "Francisco Geraldes",
+   "group": "midfielders",
+   "positions": "CAM,CM"
+  },
+  {
+   "id": "1910280",
+   "name": "Kim Du-Hyun",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1535427",
+   "name": "Enzo Monteiro",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1024479",
+   "name": "Ménder García",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1562975",
+   "name": "Lee Jong-Eon",
+   "group": "attackers",
+   "positions": "LW,ST"
+  },
+  {
+   "id": "1326550",
+   "name": "Seo Jae-Won",
+   "group": "attackers",
+   "positions": "RW,RM,LW"
+  },
+  {
+   "id": "1378534",
+   "name": "Song Chang-Seok",
+   "group": "attackers",
+   "positions": "LM"
+  },
+  {
+   "id": "1836695",
+   "name": "Yang Young-Been",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "2001705",
+   "name": "Lee Yoon-Hwan",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1440151",
+   "name": "Lee Dong-Jin",
+   "group": "attackers",
+   "positions": "LM"
+  }
+ ]
+}

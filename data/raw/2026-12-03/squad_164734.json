@@ -1,0 +1,299 @@
+{
+ "team_id": "164734",
+ "members": [
+  {
+   "id": "31093",
+   "name": "Chung Kyeong-Ho",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "468156",
+   "name": "Park Cheong-Hyo",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1789868",
+   "name": "Hong Jin-Hyeok",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1613225",
+   "name": "Kim Yu-Sung",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1440156",
+   "name": "Cho Min-Kyu",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1478081",
+   "name": "Kim Jung-Hun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1712404",
+   "name": "Jeong Seung-Bin",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "941201",
+   "name": "Abdelkarim Mammar Chaouche",
+   "group": "defenders",
+   "positions": "LB,CB"
+  },
+  {
+   "id": "1232264",
+   "name": "Lee Gi-Hyuk",
+   "group": "defenders",
+   "positions": "CB,CM,LB"
+  },
+  {
+   "id": "860427",
+   "name": "Marko Tući",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "947759",
+   "name": "Park Ho-Yeong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1903069",
+   "name": "Lee Hyo-Bin",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1429678",
+   "name": "Kim Do-Hyun",
+   "group": "defenders",
+   "positions": "RB,RWB"
+  },
+  {
+   "id": "2143654",
+   "name": "Choi Jae-Hyeok",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "195840",
+   "name": "Hong Chul",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1337112",
+   "name": "Kwon Seok-Joo",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "2189469",
+   "name": "Ko Eun-Seok",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1909020",
+   "name": "Lee Jeong-Hyun",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1613224",
+   "name": "Shin Min-Ha",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "2459006",
+   "name": "Kim Seul-Gi",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1613076",
+   "name": "Kang Seong-Yun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "667902",
+   "name": "Hwang Mun-Ki",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1636734",
+   "name": "Kang Joon-Hyuck",
+   "group": "defenders",
+   "positions": "RB,LB,LWB"
+  },
+  {
+   "id": "1135942",
+   "name": "Seo Min-Woo",
+   "group": "midfielders",
+   "positions": "CM,CB,CDM"
+  },
+  {
+   "id": "926371",
+   "name": "Kim Dong-Hyun",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "734964",
+   "name": "Kim Dae-Won",
+   "group": "midfielders",
+   "positions": "LM,LW,ST"
+  },
+  {
+   "id": "1232816",
+   "name": "Kim Yi-Seok",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1228525",
+   "name": "Kang Yun-Gu",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "1440154",
+   "name": "Lee Seung-Won",
+   "group": "midfielders",
+   "positions": "CM,ST"
+  },
+  {
+   "id": "1712402",
+   "name": "Kim Tae-Hwan",
+   "group": "midfielders",
+   "positions": "CDM"
+  },
+  {
+   "id": "1712403",
+   "name": "Hwang Eun-Chong",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1712400",
+   "name": "Won Hee-Do",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "828381",
+   "name": "Mo Jae-Hyeon",
+   "group": "midfielders",
+   "positions": "RM,RW"
+  },
+  {
+   "id": "1909021",
+   "name": "Kim Eo-Jin",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1909022",
+   "name": "Lee Yong-Jae",
+   "group": "midfielders",
+   "positions": "CDM"
+  },
+  {
+   "id": "1909019",
+   "name": "Yeo Jun-Yeop",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "881709",
+   "name": "Jesse Sekidika",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1909018",
+   "name": "Cho Won-Woo",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "828059",
+   "name": "Lee You-Hyeon",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "727423",
+   "name": "Kim Gun-Hee",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1136002",
+   "name": "Goh Young-Jun",
+   "group": "attackers",
+   "positions": "ST,RM"
+  },
+  {
+   "id": "1660250",
+   "name": "Jin Jun-Seo",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1232813",
+   "name": "Park Sang-Hyeok",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1712401",
+   "name": "Yoo Byung-Heon",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1712410",
+   "name": "Lee Ji-Ho",
+   "group": "attackers",
+   "positions": "LM"
+  },
+  {
+   "id": "1909017",
+   "name": "Lee Eun-Ho",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1909023",
+   "name": "Choe Ji-Nam",
+   "group": "attackers",
+   "positions": "CAM"
+  },
+  {
+   "id": "1122603",
+   "name": "Abdalla Halaihal",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "925873",
+   "name": "Choe Byeong-Chan",
+   "group": "attackers",
+   "positions": "ST,RM"
+  }
+ ]
+}

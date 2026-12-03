@@ -1,0 +1,245 @@
+{
+ "team_id": "88517",
+ "members": [
+  {
+   "id": "1437716",
+   "name": "Lee Jung-Hyo",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1233077",
+   "name": "Kim Min-Jun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "655368",
+   "name": "Yang Hyung-Mo",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1261735",
+   "name": "Kim Joon-Hong",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1860836",
+   "name": "Lee Gyung-Jun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1720266",
+   "name": "Kwak Sung-Hoon",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "2001754",
+   "name": "Mo Gyeong-Bin",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "523630",
+   "name": "Song Ju-Hun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1816702",
+   "name": "Ko Jong-Hyun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1836923",
+   "name": "Lee Jun-Jae",
+   "group": "defenders",
+   "positions": "LWB,RB,LB"
+  },
+  {
+   "id": "2001748",
+   "name": "Yeo Min-Jun",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1836821",
+   "name": "Geong Seong-Min",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1149449",
+   "name": "Choi Ji-Mook",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "245526",
+   "name": "Hong Jeong-Ho",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1296498",
+   "name": "Kim Min-Woo",
+   "group": "defenders",
+   "positions": "CM,LB,CB,CDM"
+  },
+  {
+   "id": "1759631",
+   "name": "Lee Geon-Hee",
+   "group": "defenders",
+   "positions": "RB,RWB"
+  },
+  {
+   "id": "1999321",
+   "name": "Yoon Geun-Yeong",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "731211",
+   "name": "Jung Dong-Yoon",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1026830",
+   "name": "Park Dae-Won",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1711633",
+   "name": "Han Hyeon-Seo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1385649",
+   "name": "Lee Sang-Min",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1807390",
+   "name": "Lim Ji-Hoon",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "892655",
+   "name": "Fessin",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "914392",
+   "name": "Keelan Lebon",
+   "group": "midfielders",
+   "positions": "LM,LW"
+  },
+  {
+   "id": "1384003",
+   "name": "Jeong Ho-Yeon",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1382921",
+   "name": "Park Hyun-Bin",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1836424",
+   "name": "Kim Seong-Ju",
+   "group": "midfielders",
+   "positions": "CAM"
+  },
+  {
+   "id": "1233006",
+   "name": "Kang Seong-Jin",
+   "group": "midfielders",
+   "positions": "RM,RW"
+  },
+  {
+   "id": "730758",
+   "name": "Ko Seung-Beom",
+   "group": "midfielders",
+   "positions": "CM,ST"
+  },
+  {
+   "id": "1440083",
+   "name": "Kim Ju-Chan",
+   "group": "midfielders",
+   "positions": "LM,LW"
+  },
+  {
+   "id": "934707",
+   "name": "Bruno Silva",
+   "group": "midfielders",
+   "positions": "LM,LW"
+  },
+  {
+   "id": "1844484",
+   "name": "Kim Ji-Sung",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1970965",
+   "name": "Kim Do-Yeon",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "406542",
+   "name": "Reis",
+   "group": "attackers",
+   "positions": "ST,RW,LM"
+  },
+  {
+   "id": "1136077",
+   "name": "Kang Hyun-Muk",
+   "group": "attackers",
+   "positions": "ST,RM,CM"
+  },
+  {
+   "id": "1276829",
+   "name": "Luis Mina",
+   "group": "attackers",
+   "positions": "LW,ST,LM"
+  },
+  {
+   "id": "1663690",
+   "name": "Kim Ji-Ho",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "925339",
+   "name": "Kim Ji-Hyun",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1626136",
+   "name": "Kim Gyeol",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "927134",
+   "name": "Edgaras Dubickas",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

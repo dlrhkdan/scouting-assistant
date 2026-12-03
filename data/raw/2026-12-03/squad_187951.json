@@ -1,0 +1,233 @@
+{
+ "team_id": "187951",
+ "members": [
+  {
+   "id": "1185261",
+   "name": "Park Kun-Ha",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "883654",
+   "name": "Lee Yun-Oh",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "926373",
+   "name": "Jeong Min-Ki",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "253596",
+   "name": "Yang Han-Been",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1836946",
+   "name": "Moon Jung-Woo",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1326687",
+   "name": "Park Cheol-Woo",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "2001743",
+   "name": "Kim Jeong-Wan",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "846061",
+   "name": "Derlan",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1440059",
+   "name": "Lee Hyun-Yong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1026772",
+   "name": "Kim Ji-Hoon",
+   "group": "defenders",
+   "positions": "CB,LB"
+  },
+  {
+   "id": "730781",
+   "name": "Hong Joon-Ho",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "924279",
+   "name": "Jo Jin-Woo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "940524",
+   "name": "Lee Ji-Sol",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "734971",
+   "name": "Seo Jae-Min",
+   "group": "defenders",
+   "positions": "LB,LWB"
+  },
+  {
+   "id": "469668",
+   "name": "Kang Yun-Koo",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1616952",
+   "name": "Jang Yeong-Woo",
+   "group": "defenders",
+   "positions": "RB,CB"
+  },
+  {
+   "id": "925851",
+   "name": "Lee Si-Young",
+   "group": "defenders",
+   "positions": "RB,RW,LB"
+  },
+  {
+   "id": "2001733",
+   "name": "Baek Seung-Hwan",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "2001742",
+   "name": "Jang Yeon-Woo",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1030776",
+   "name": "Lee Jae-Won",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "730674",
+   "name": "Han Chan-Hee",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "1110903",
+   "name": "Matheus Frizzo",
+   "group": "midfielders",
+   "positions": "CAM,RM,CM,ST"
+  },
+  {
+   "id": "1136193",
+   "name": "Goo Bon-Cheol",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "829061",
+   "name": "Koki Tsukagawa",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1714858",
+   "name": "Yeom Do-Hyun",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "2001737",
+   "name": "Ahn Jun-Gyu",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "1023047",
+   "name": "Matheus Babi",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "730770",
+   "name": "Kim Jeong-Hwan",
+   "group": "attackers",
+   "positions": "RW,LW"
+  },
+  {
+   "id": "440352",
+   "name": "Martin Hoel Andersen",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "925804",
+   "name": "Kim Gyeong-Min",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1326512",
+   "name": "Choi Gi-Yun",
+   "group": "attackers",
+   "positions": "RW,CAM,RM"
+  },
+  {
+   "id": "1623632",
+   "name": "Jung Seung-Bae",
+   "group": "attackers",
+   "positions": "LW,LM,ST"
+  },
+  {
+   "id": "1714851",
+   "name": "Baek Kyung",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "2001732",
+   "name": "Choe Ryun-Seong",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "2001736",
+   "name": "Park Jae-Hun",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "523715",
+   "name": "Lee Gwang-Hyeok",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1559322",
+   "name": "Kim Do-Yoon",
+   "group": "attackers",
+   "positions": "LW,LM"
+  },
+  {
+   "id": "1659364",
+   "name": "Ha Jeong-Woo",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

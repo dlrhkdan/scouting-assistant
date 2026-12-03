@@ -1,0 +1,227 @@
+{
+ "team_id": "133901",
+ "members": [
+  {
+   "id": "1169325",
+   "name": "Joo Seung-jin",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1712337",
+   "name": "Park Man-Ho",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "824471",
+   "name": "Ahn Joon-Soo",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1136074",
+   "name": "An Chan-Gi",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1613070",
+   "name": "Park Sang-Young",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1337150",
+   "name": "Min Gyeong-Hyeon",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1054175",
+   "name": "Kim Hyun-Woo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "828223",
+   "name": "Kim Min-Kyu",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1136232",
+   "name": "Lim Dug-Keun",
+   "group": "defenders",
+   "positions": "CB,CM"
+  },
+  {
+   "id": "1232409",
+   "name": "Park Jin-Seong",
+   "group": "defenders",
+   "positions": "LB,CB"
+  },
+  {
+   "id": "1149526",
+   "name": "Hong Si-Hoo",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1836904",
+   "name": "Kim Seo-Jin",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1135895",
+   "name": "Park Min-Seo",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1232943",
+   "name": "Byeon Jun-Soo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1347356",
+   "name": "Kim Jin-Ho",
+   "group": "defenders",
+   "positions": "RB,LB"
+  },
+  {
+   "id": "1232556",
+   "name": "Song Jun-Seok",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1242481",
+   "name": "Kang Young-Hun",
+   "group": "defenders",
+   "positions": "LM"
+  },
+  {
+   "id": "1430786",
+   "name": "Lee Sang-Hyeok",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1816705",
+   "name": "Lim Jun-Young",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "1136205",
+   "name": "Kim In-Gyun",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1617321",
+   "name": "Chung Ma-Ho",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1272121",
+   "name": "Hong Yun-Sang",
+   "group": "midfielders",
+   "positions": "LM,LW"
+  },
+  {
+   "id": "1649282",
+   "name": "Kang Ju-Hyeok",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "1232393",
+   "name": "Roh Kyung-Ho",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1617282",
+   "name": "Yoon Jae-Seok",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "1232526",
+   "name": "Lee Kang-Hyun",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1233817",
+   "name": "Oh Jae-Hyeok",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1135960",
+   "name": "Heo Yool",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1649339",
+   "name": "Choi Gyu-Hyeon",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1714797",
+   "name": "Kim Jun-Ha",
+   "group": "midfielders",
+   "positions": "RM,ST,CAM"
+  },
+  {
+   "id": "1135945",
+   "name": "Hong Won-Jin",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "827997",
+   "name": "Lee Sang-Heon",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1326665",
+   "name": "Kang Min-Geu",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1451105",
+   "name": "Jeong Jae-Min",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1437914",
+   "name": "Park Yong-Hui",
+   "group": "attackers",
+   "positions": "RM"
+  },
+  {
+   "id": "1232489",
+   "name": "Byeon Gyung-Jun",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1337187",
+   "name": "Park Ji-Won",
+   "group": "attackers",
+   "positions": "LM"
+  }
+ ]
+}

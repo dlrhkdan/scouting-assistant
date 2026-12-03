@@ -1,0 +1,215 @@
+{
+ "team_id": "133896",
+ "members": [
+  {
+   "id": "1696271",
+   "name": "Hyun-Seok Kim",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1711616",
+   "name": "Ryu Seong-Min",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "433265",
+   "name": "Jo Hyeon-Woo",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "827996",
+   "name": "Moon Jung-In",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "655361",
+   "name": "Hwang Byeong-Geun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1326406",
+   "name": "Moon Hyun-Ho",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1714868",
+   "name": "Jung Seong-Bin",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "253827",
+   "name": "Lee Yong",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "827576",
+   "name": "Yoon Jong-Gyu",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1543595",
+   "name": "Seo Myong-Gwan",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "631622",
+   "name": "Jung Seung-Hyun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "196261",
+   "name": "Kim Young-Gwon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1136082",
+   "name": "Cho Hyun-Taek",
+   "group": "defenders",
+   "positions": "LB,LWB,LM"
+  },
+  {
+   "id": "925329",
+   "name": "Lee Jae-Ik",
+   "group": "defenders",
+   "positions": "CB,RB"
+  },
+  {
+   "id": "527548",
+   "name": "Sim Sang-Min",
+   "group": "defenders",
+   "positions": "RB,LB,RM"
+  },
+  {
+   "id": "1478084",
+   "name": "Choi Seok-Hyun",
+   "group": "defenders",
+   "positions": "RB,RM"
+  },
+  {
+   "id": "259307",
+   "name": "Darijan Bojanić",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "1836423",
+   "name": "Park Woo-Jin",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "622124",
+   "name": "Lee Gyu-Sung",
+   "group": "midfielders",
+   "positions": "CM,CDM,CAM"
+  },
+  {
+   "id": "1430779",
+   "name": "Jang Si-Young",
+   "group": "midfielders",
+   "positions": "RM,LM,RW"
+  },
+  {
+   "id": "620995",
+   "name": "Park Yong-Woo",
+   "group": "midfielders",
+   "positions": "CDM,CM"
+  },
+  {
+   "id": "1903058",
+   "name": "Jo Min-seo",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "660154",
+   "name": "Thomas Kotte",
+   "group": "midfielders",
+   "positions": "CM,CB,CDM"
+  },
+  {
+   "id": "491879",
+   "name": "Miłosz Trojak",
+   "group": "midfielders",
+   "positions": "CB,CM,CDM"
+  },
+  {
+   "id": "1711614",
+   "name": "Back In-Woo",
+   "group": "midfielders",
+   "positions": "LW"
+  },
+  {
+   "id": "1027460",
+   "name": "Lee Hui-Gyun",
+   "group": "attackers",
+   "positions": "LW,CAM,CM"
+  },
+  {
+   "id": "670941",
+   "name": "Marcão",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "954131",
+   "name": "Lee Dong-Gyeong",
+   "group": "attackers",
+   "positions": "ST,CAM,RM,RW"
+  },
+  {
+   "id": "878741",
+   "name": "Erick Farias",
+   "group": "attackers",
+   "positions": "LW,ST"
+  },
+  {
+   "id": "848096",
+   "name": "Lee Jin-Hyun",
+   "group": "attackers",
+   "positions": "RW,LW,CM"
+  },
+  {
+   "id": "528168",
+   "name": "Kang Sang-Woo",
+   "group": "attackers",
+   "positions": "LW,RWB,LM"
+  },
+  {
+   "id": "1613064",
+   "name": "Jeong Jae-Sang",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1317111",
+   "name": "Pedrinho",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1026086",
+   "name": "Benji Michel",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1354250",
+   "name": "Yago Cariello",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

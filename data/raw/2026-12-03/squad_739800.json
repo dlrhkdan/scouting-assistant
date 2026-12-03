@@ -1,0 +1,215 @@
+{
+ "team_id": "739800",
+ "members": [
+  {
+   "id": "36034",
+   "name": "Cha Du-Ri",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1836775",
+   "name": "Kim Seung-Gun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1836765",
+   "name": "Kim Ki-Hun",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1488701",
+   "name": "Kim Tae-Jun",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "1437168",
+   "name": "Park Eui-Jeong",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1677206",
+   "name": "Lim Chan-youl",
+   "group": "defenders",
+   "positions": "LM,CB"
+  },
+  {
+   "id": "1233064",
+   "name": "Jang Min-Jun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1051094",
+   "name": "Aleksandar Vojnović",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1437331",
+   "name": "Park Jun-Seo",
+   "group": "defenders",
+   "positions": "CB,RB,RWB,LM"
+  },
+  {
+   "id": "2001684",
+   "name": "Kim Je-Yul",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "2001685",
+   "name": "Kim Sung-Jin",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1613220",
+   "name": "Ham Sun-Woo",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "730832",
+   "name": "Lee Rae-Jun",
+   "group": "defenders",
+   "positions": "CB,CDM,ST"
+  },
+  {
+   "id": "1337185",
+   "name": "Yang Si-Hoo",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "926408",
+   "name": "Kim Jung-Min",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1538025",
+   "name": "Jeon Seong-Jin",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1836776",
+   "name": "Park Jae-Seong",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "925644",
+   "name": "Choi Myung-Hee",
+   "group": "midfielders",
+   "positions": "CM,RM"
+  },
+  {
+   "id": "1026759",
+   "name": "Park Kyung-Min",
+   "group": "midfielders",
+   "positions": "LM,LWB"
+  },
+  {
+   "id": "1375562",
+   "name": "Kim Dae-Hwan",
+   "group": "midfielders",
+   "positions": "RM,RWB,LWB,LB"
+  },
+  {
+   "id": "1326509",
+   "name": "Choi Ye-Hoon",
+   "group": "midfielders",
+   "positions": "LM"
+  },
+  {
+   "id": "1836722",
+   "name": "Jeong Yong-hee",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "2001688",
+   "name": "Lim Byeong-Hun",
+   "group": "midfielders",
+   "positions": "LW"
+  },
+  {
+   "id": "255229",
+   "name": "Lee Jong-Sung",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1232214",
+   "name": "Jegal Jae-Min",
+   "group": "attackers",
+   "positions": "LW,LM"
+  },
+  {
+   "id": "954142",
+   "name": "Sava Petrov",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "935064",
+   "name": "Demethryus",
+   "group": "attackers",
+   "positions": "LW,LM"
+  },
+  {
+   "id": "726274",
+   "name": "Leonard Pllana",
+   "group": "attackers",
+   "positions": "RW,ST,RM"
+  },
+  {
+   "id": "637922",
+   "name": "Kim Byong-Oh",
+   "group": "attackers",
+   "positions": "ST,LW"
+  },
+  {
+   "id": "2001686",
+   "name": "Kim Woo-Jin",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1440139",
+   "name": "Son Seung-Beom",
+   "group": "attackers",
+   "positions": "RM"
+  },
+  {
+   "id": "1999308",
+   "name": "Hwang Kun-Sung",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1331695",
+   "name": "Lee Ji-Han",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "458982",
+   "name": "Stanislav Iljutcenko",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1999278",
+   "name": "Kim Beom-Hwan",
+   "group": "attackers",
+   "positions": null
+  }
+ ]
+}

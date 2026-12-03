@@ -1,0 +1,239 @@
+{
+ "team_id": "133899",
+ "members": [
+  {
+   "id": "1805161",
+   "name": "Bae Sung-Jae",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "1836933",
+   "name": "Shin Jun-Seo",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "654172",
+   "name": "Lee Ki-Hyun",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1326544",
+   "name": "An Ho-Jin",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "215198",
+   "name": "Lee Bum-Soo",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1026784",
+   "name": "Kim Tae-Hoon",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1999280",
+   "name": "Cho Woo-Young",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1337181",
+   "name": "Lee Gyu-Baek",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1999282",
+   "name": "Choe Seong-Hun",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1999299",
+   "name": "Kim Kyu-Min",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1149527",
+   "name": "Kim Sun-Ho",
+   "group": "defenders",
+   "positions": "LWB"
+  },
+  {
+   "id": "1478067",
+   "name": "Lee Chan-Ouk",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1136227",
+   "name": "Kim Hyeong-Won",
+   "group": "defenders",
+   "positions": "CB,CM,CDM"
+  },
+  {
+   "id": "252614",
+   "name": "Yun Il-Lok",
+   "group": "defenders",
+   "positions": "RB,RWB,LW,LB"
+  },
+  {
+   "id": "924309",
+   "name": "Choi Jung-Won",
+   "group": "defenders",
+   "positions": "CB,CDM"
+  },
+  {
+   "id": "1232294",
+   "name": "Son Ho-Jun",
+   "group": "defenders",
+   "positions": "RB,RM,RWB,LB,LWB"
+  },
+  {
+   "id": "1999281",
+   "name": "Aleksa Karadžić",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1831648",
+   "name": "Jung Hyun-Wook",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1999277",
+   "name": "Kim Yeon-Soo",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1311921",
+   "name": "Lucão",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1999297",
+   "name": "Jang Seung-Woo",
+   "group": "defenders",
+   "positions": "LM"
+  },
+  {
+   "id": "1613219",
+   "name": "Bae Hyun-Seo",
+   "group": "midfielders",
+   "positions": "CM,LB,LM,LWB,LW"
+  },
+  {
+   "id": "934824",
+   "name": "Lim Eun-Su",
+   "group": "midfielders",
+   "positions": "CB"
+  },
+  {
+   "id": "622042",
+   "name": "Lee Chan-Dong",
+   "group": "midfielders",
+   "positions": "CDM,CB,CM"
+  },
+  {
+   "id": "1836929",
+   "name": "Jeon Min-Su",
+   "group": "midfielders",
+   "positions": "LM,LB"
+  },
+  {
+   "id": "1836422",
+   "name": "Lim Hyun-Sub",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "925538",
+   "name": "Kwon Gi-Pyo",
+   "group": "midfielders",
+   "positions": "CM,LWB,LW,LB,LM,CAM"
+  },
+  {
+   "id": "1232405",
+   "name": "Kim Jun-Ho",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "925652",
+   "name": "Song Hong-Min",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1329017",
+   "name": "Kim Jung-Hyeon",
+   "group": "midfielders",
+   "positions": "CM,CDM,CAM"
+  },
+  {
+   "id": "1836935",
+   "name": "Kim Ha-Min",
+   "group": "midfielders",
+   "positions": "CM,CAM"
+  },
+  {
+   "id": "727896",
+   "name": "Chigozie Emmanuel Mbah",
+   "group": "attackers",
+   "positions": "LW,ST,RW"
+  },
+  {
+   "id": "1440149",
+   "name": "Cho Jin-Hyuk",
+   "group": "attackers",
+   "positions": "LW,RM,CM"
+  },
+  {
+   "id": "1232265",
+   "name": "Cho Sang-Jun",
+   "group": "attackers",
+   "positions": "RW,RM"
+  },
+  {
+   "id": "1488559",
+   "name": "Felipe Fonseca",
+   "group": "attackers",
+   "positions": "RW"
+  },
+  {
+   "id": "1711626",
+   "name": "Lee Heon-Jae",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1751268",
+   "name": "Kim Hyeon-Oh",
+   "group": "attackers",
+   "positions": "ST,LM"
+  },
+  {
+   "id": "1438386",
+   "name": "Marcus Uberaba",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "1149525",
+   "name": "Lee Jung-Min",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

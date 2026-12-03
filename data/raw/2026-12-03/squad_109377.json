@@ -1,0 +1,221 @@
+{
+ "team_id": "109377",
+ "members": [
+  {
+   "id": "117386",
+   "name": "Lim Kwan-Sik",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "654186",
+   "name": "Choi Bong-Jin",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "2001691",
+   "name": "Jo Min-Hyeop",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "623020",
+   "name": "Lee Jun-Hee",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "925532",
+   "name": "Yoo Ji-Ha",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1027301",
+   "name": "Kim Ju-Yeop",
+   "group": "defenders",
+   "positions": "RB,CB,RM,LM"
+  },
+  {
+   "id": "307769",
+   "name": "Ku Hyun-Jun",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "730663",
+   "name": "Jang Soon-Hyeok",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "948970",
+   "name": "Min Jun-Yeong",
+   "group": "defenders",
+   "positions": "LB"
+  },
+  {
+   "id": "533180",
+   "name": "Kim Yong-Hwan",
+   "group": "defenders",
+   "positions": "RB,LB"
+  },
+  {
+   "id": "2001689",
+   "name": "Ho Song",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1836779",
+   "name": "Jung Tae-In",
+   "group": "defenders",
+   "positions": "CM,LWB,LB"
+  },
+  {
+   "id": "1351103",
+   "name": "Hong Seok-Hyeon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "730677",
+   "name": "Kim Gyeong-Jae",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1364546",
+   "name": "Noh Dong-Geon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1039207",
+   "name": "Jérémy Corinus",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "2001687",
+   "name": "Kim Joo-Heon",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1439993",
+   "name": "Jung Kang-Min",
+   "group": "defenders",
+   "positions": "RB,LB,LM,RM"
+  },
+  {
+   "id": "926618",
+   "name": "Choi Han-Sol",
+   "group": "midfielders",
+   "positions": "CM,CB,CDM"
+  },
+  {
+   "id": "1462064",
+   "name": "Park Tae-Yong",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1104176",
+   "name": "Jeong Ji-Yong",
+   "group": "midfielders",
+   "positions": "LM,LW"
+  },
+  {
+   "id": "1326677",
+   "name": "Yoon Min-Ho",
+   "group": "midfielders",
+   "positions": "CM,ST,RM,RW"
+  },
+  {
+   "id": "1376886",
+   "name": "Kim Beom-Su",
+   "group": "midfielders",
+   "positions": "RM,RW,RB"
+  },
+  {
+   "id": "1513026",
+   "name": "Yang Ji-San",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1440072",
+   "name": "Cho Young-Kwang",
+   "group": "midfielders",
+   "positions": "RM"
+  },
+  {
+   "id": "640481",
+   "name": "Jang Yun-Ho",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1836781",
+   "name": "Son Gun-Ho",
+   "group": "midfielders",
+   "positions": "LM,LB"
+  },
+  {
+   "id": "1515639",
+   "name": "Ryu Kwang-Hyun",
+   "group": "midfielders",
+   "positions": "LB"
+  },
+  {
+   "id": "1149464",
+   "name": "Ha Nam",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "493595",
+   "name": "Valdívia",
+   "group": "attackers",
+   "positions": "ST,CAM,CM"
+  },
+  {
+   "id": "538536",
+   "name": "Ronan",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "1457151",
+   "name": "Kim Min-Seok",
+   "group": "attackers",
+   "positions": null
+  },
+  {
+   "id": "927684",
+   "name": "Irakli Bughridze",
+   "group": "attackers",
+   "positions": "RM"
+  },
+  {
+   "id": "1295543",
+   "name": "Chu Sang-Hun",
+   "group": "attackers",
+   "positions": "CM"
+  },
+  {
+   "id": "1381730",
+   "name": "Mirandinha",
+   "group": "attackers",
+   "positions": "RW,LW,RM"
+  },
+  {
+   "id": "827994",
+   "name": "Kim Kyung-Jun",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}

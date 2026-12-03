@@ -1,0 +1,483 @@
+{
+ "id": 253827,
+ "name": "Lee Yong",
+ "birthDate": "1986-12-24T00:00:00.000Z",
+ "primaryTeam": {
+  "teamId": 133896,
+  "teamName": "Ulsan HD FC",
+  "onLoan": false,
+  "teamColors": {
+   "color": "#084898",
+   "colorAlternate": "#2152a4",
+   "colorAway": "#BE8E03",
+   "colorAwayAlternate": "#FFC005"
+  }
+ },
+ "playerInformation": [
+  {
+   "value": {
+    "numberValue": 180,
+    "key": null,
+    "fallback": "180 cm"
+   },
+   "title": "Height",
+   "translationKey": "height_sentencecase"
+  },
+  {
+   "value": {
+    "numberValue": 39,
+    "options": {
+     "style": "unit",
+     "unit": "year",
+     "unitDisplay": "long"
+    },
+    "key": null,
+    "fallback": "39"
+   },
+   "title": "Age",
+   "translationKey": "age_sentencecase"
+  },
+  {
+   "value": {
+    "key": "both",
+    "fallback": "Both"
+   },
+   "title": "Preferred foot",
+   "translationKey": "preferred_foot"
+  },
+  {
+   "value": {
+    "key": null,
+    "fallback": "Korea Republic"
+   },
+   "title": "Country",
+   "translationKey": "country_sentencecase",
+   "icon": {
+    "type": "country",
+    "id": "KOR"
+   },
+   "countryCode": "KOR",
+   "nationalTeamId": 7804
+  },
+  {
+   "value": {
+    "numberValue": 170551,
+    "key": null,
+    "fallback": "€170.6k"
+   },
+   "title": "Market value",
+   "translationKey": "transfer_value"
+  }
+ ],
+ "positionDescription": {
+  "primaryPosition": {
+   "label": "defender",
+   "key": null
+  },
+  "positions": [
+   {
+    "strPos": {
+     "label": "Right Back",
+     "key": "rightback"
+    },
+    "strPosShort": {
+     "label": "RB",
+     "key": "rightback_short"
+    },
+    "occurences": 1,
+    "position": "32",
+    "isMainPosition": false,
+    "pitchPositionData": null
+   },
+   {
+    "strPos": {
+     "label": "Right Midfielder",
+     "key": "rightmidfielder"
+    },
+    "strPosShort": {
+     "label": "RM",
+     "key": "rightmidfielder_short"
+    },
+    "occurences": 1,
+    "position": "72",
+    "isMainPosition": false,
+    "pitchPositionData": null
+   }
+  ]
+ },
+ "mainLeague": {
+  "leagueId": 9080,
+  "leagueName": "K-League 1 Final Group A",
+  "season": "2026",
+  "stats": [
+   {
+    "title": "Goals",
+    "localizedTitleId": "goals",
+    "value": 0
+   },
+   {
+    "title": "Assists",
+    "localizedTitleId": "assists",
+    "value": 0
+   },
+   {
+    "title": "Started",
+    "localizedTitleId": "player_started_matches",
+    "value": 1
+   },
+   {
+    "title": "Matches",
+    "localizedTitleId": "matches_uppercase",
+    "value": 1
+   },
+   {
+    "title": "Minutes played",
+    "localizedTitleId": "minutes_played",
+    "value": 34
+   },
+   {
+    "title": "Rating",
+    "localizedTitleId": "rating",
+    "value": 6.12
+   },
+   {
+    "title": "Yellow cards",
+    "localizedTitleId": "yellow_cards",
+    "value": 0
+   },
+   {
+    "title": "Red cards",
+    "localizedTitleId": "red_cards",
+    "value": 0
+   }
+  ]
+ },
+ "statSeasons": [
+  {
+   "seasonName": "2026",
+   "tournaments": [
+    {
+     "name": "K-League 1 Final Group A",
+     "tournamentId": 9080,
+     "entryId": "0-0",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2025",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "1-0",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2024",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "2-0",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2023",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "3-0",
+     "hasDeepStats": true
+    },
+    {
+     "name": "K-League 1 Qualification",
+     "tournamentId": 9422,
+     "entryId": "3-1",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2022",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "4-0",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2021",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "5-0",
+     "hasDeepStats": false
+    },
+    {
+     "name": "AFC Champions League Elite",
+     "tournamentId": 525,
+     "entryId": "5-1",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2020",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "6-0",
+     "hasDeepStats": false
+    }
+   ]
+  },
+  {
+   "seasonName": "2019",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "7-0",
+     "hasDeepStats": false
+    },
+    {
+     "name": "Asian Cup",
+     "tournamentId": 290,
+     "entryId": "7-1",
+     "hasDeepStats": false
+    },
+    {
+     "name": "World Cup AFC qualification",
+     "tournamentId": 10197,
+     "entryId": "7-2",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2018",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "8-0",
+     "hasDeepStats": false
+    },
+    {
+     "name": "World Cup",
+     "tournamentId": 77,
+     "entryId": "8-1",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2014",
+   "tournaments": [
+    {
+     "name": "World Cup",
+     "tournamentId": 77,
+     "entryId": "9-0",
+     "hasDeepStats": false
+    }
+   ]
+  }
+ ],
+ "statsSection": [
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "goals",
+     "per90": 0,
+     "percentileRank": 0,
+     "percentileRankPer90": 0,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Goals"
+    },
+    {
+     "localizedTitleId": "shots",
+     "per90": 0,
+     "percentileRank": 0,
+     "percentileRankPer90": 0,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Shots"
+    }
+   ],
+   "localizedTitleId": "shooting",
+   "title": "Shooting",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "assists",
+     "per90": 0,
+     "percentileRank": 0,
+     "percentileRankPer90": 0,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Assists"
+    },
+    {
+     "localizedTitleId": "expected_assists",
+     "per90": 0.010522111209438127,
+     "percentileRank": 0.9174311926605505,
+     "percentileRankPer90": 2.7522935779816518,
+     "statFormat": "fraction",
+     "statValue": "0.00",
+     "title": "xA"
+    },
+    {
+     "localizedTitleId": "successful_passes",
+     "per90": 29.117647058823533,
+     "percentileRank": 0.9174311926605505,
+     "percentileRankPer90": 45.87155963302752,
+     "statFormat": "number",
+     "statValue": "11",
+     "title": "Accurate passes"
+    },
+    {
+     "localizedTitleId": "successful_passes_accuracy",
+     "per90": 78.57142857142857,
+     "percentileRank": 23.853211009174313,
+     "percentileRankPer90": 23.853211009174313,
+     "statFormat": "percent",
+     "statValue": "78.6",
+     "title": "Pass accuracy"
+    }
+   ],
+   "localizedTitleId": "passing",
+   "title": "Passing",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "touches",
+     "per90": 45,
+     "percentileRank": 0.9174311926605505,
+     "percentileRankPer90": 23.853211009174313,
+     "statFormat": "number",
+     "statValue": "17",
+     "title": "Touches"
+    },
+    {
+     "localizedTitleId": "dispossessed",
+     "per90": 0,
+     "percentileRank": 100,
+     "percentileRankPer90": 100,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Dispossessed"
+    }
+   ],
+   "localizedTitleId": "possession",
+   "title": "Possession",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "defensive_actions",
+     "per90": 2.6470588235294117,
+     "percentileRank": 0.9174311926605505,
+     "percentileRankPer90": 22.018348623853214,
+     "statFormat": "number",
+     "statValue": "1",
+     "title": "Defensive actions"
+    },
+    {
+     "localizedTitleId": "interceptions",
+     "per90": 2.6470588235294117,
+     "percentileRank": 2.7522935779816518,
+     "percentileRankPer90": 100,
+     "statFormat": "number",
+     "statValue": "1",
+     "title": "Interceptions"
+    },
+    {
+     "localizedTitleId": "recoveries",
+     "per90": 7.9411764705882355,
+     "percentileRank": 0.9174311926605505,
+     "percentileRankPer90": 100,
+     "statFormat": "number",
+     "statValue": "3",
+     "title": "Recoveries"
+    },
+    {
+     "localizedTitleId": "clean_sheet_team_title",
+     "per90": 0,
+     "percentileRank": 0,
+     "percentileRankPer90": 0,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Clean sheets"
+    },
+    {
+     "localizedTitleId": "goals_conceded_while_on_pitch",
+     "per90": 0,
+     "percentileRank": 100,
+     "percentileRankPer90": 100,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Goals conceded while on pitch"
+    },
+    {
+     "localizedTitleId": "expected_goals_against_while_on_pitch",
+     "per90": 0.10879411526462611,
+     "percentileRank": 99.08256880733946,
+     "percentileRankPer90": 99.08256880733946,
+     "statFormat": "fraction",
+     "statValue": "0.04",
+     "title": "xG against while on pitch"
+    }
+   ],
+   "localizedTitleId": "defending",
+   "title": "Defending",
+   "type": "stat-values"
+  },
+  {
+   "display": "stats-group",
+   "items": [
+    {
+     "localizedTitleId": "yellow_cards",
+     "per90": 0,
+     "percentileRank": 100,
+     "percentileRankPer90": 100,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Yellow cards"
+    },
+    {
+     "localizedTitleId": "red_cards",
+     "per90": 0,
+     "percentileRank": 100,
+     "percentileRankPer90": 100,
+     "statFormat": "number",
+     "statValue": "0",
+     "title": "Red cards"
+    }
+   ],
+   "localizedTitleId": "discipline",
+   "title": "Discipline",
+   "type": "stat-values"
+  }
+ ]
+}

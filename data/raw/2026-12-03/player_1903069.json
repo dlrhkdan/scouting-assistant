@@ -1,0 +1,165 @@
+{
+ "id": 1903069,
+ "name": "Lee Hyo-Bin",
+ "birthDate": "2007-08-01T00:00:00.000Z",
+ "primaryTeam": {
+  "teamId": 164734,
+  "teamName": "Gangwon FC",
+  "onLoan": false,
+  "teamColors": {
+   "color": "#DB6039",
+   "colorAlternate": "#DB6039",
+   "colorAway": "#006363",
+   "colorAwayAlternate": "#006363"
+  }
+ },
+ "playerInformation": [
+  {
+   "value": {
+    "numberValue": 25,
+    "options": {},
+    "key": null,
+    "fallback": 25
+   },
+   "title": "Shirt",
+   "translationKey": "shirt"
+  },
+  {
+   "value": {
+    "numberValue": 19,
+    "options": {
+     "style": "unit",
+     "unit": "year",
+     "unitDisplay": "long"
+    },
+    "key": null,
+    "fallback": "19"
+   },
+   "title": "Age",
+   "translationKey": "age_sentencecase"
+  },
+  {
+   "value": {
+    "key": null,
+    "fallback": "Korea Republic"
+   },
+   "title": "Country",
+   "translationKey": "country_sentencecase",
+   "icon": {
+    "type": "country",
+    "id": "KOR"
+   },
+   "countryCode": "KOR",
+   "nationalTeamId": 7804
+  },
+  {
+   "value": {
+    "numberValue": 552794,
+    "key": null,
+    "fallback": "€552.8k"
+   },
+   "title": "Market value",
+   "translationKey": "transfer_value"
+  }
+ ],
+ "positionDescription": {
+  "primaryPosition": {
+   "label": "defender",
+   "key": null
+  },
+  "positions": [
+   {
+    "strPos": {
+     "label": "Left Back",
+     "key": "leftback"
+    },
+    "strPosShort": {
+     "label": "LB",
+     "key": "leftback_short"
+    },
+    "occurences": 1,
+    "position": "38",
+    "isMainPosition": false,
+    "pitchPositionData": null
+   }
+  ]
+ },
+ "mainLeague": {
+  "leagueId": 9080,
+  "leagueName": "K-League 1",
+  "season": "2026",
+  "stats": [
+   {
+    "title": "Goals",
+    "localizedTitleId": "goals",
+    "value": 0
+   },
+   {
+    "title": "Assists",
+    "localizedTitleId": "assists",
+    "value": 0
+   },
+   {
+    "title": "Started",
+    "localizedTitleId": "player_started_matches",
+    "value": 0
+   },
+   {
+    "title": "Matches",
+    "localizedTitleId": "matches_uppercase",
+    "value": 1
+   },
+   {
+    "title": "Minutes played",
+    "localizedTitleId": "minutes_played",
+    "value": 24
+   },
+   {
+    "title": "Rating",
+    "localizedTitleId": "rating",
+    "value": 6.65
+   },
+   {
+    "title": "Yellow cards",
+    "localizedTitleId": "yellow_cards",
+    "value": 1
+   },
+   {
+    "title": "Red cards",
+    "localizedTitleId": "red_cards",
+    "value": 0
+   }
+  ]
+ },
+ "statSeasons": [
+  {
+   "seasonName": "2026",
+   "tournaments": [
+    {
+     "name": "K-League 1",
+     "tournamentId": 9080,
+     "entryId": "0-0",
+     "hasDeepStats": true
+    },
+    {
+     "name": "AFC Champions League Two",
+     "tournamentId": 9469,
+     "entryId": "0-1",
+     "hasDeepStats": true
+    }
+   ]
+  },
+  {
+   "seasonName": "2025/2026",
+   "tournaments": [
+    {
+     "name": "AFC Champions League Elite",
+     "tournamentId": 525,
+     "entryId": "1-0",
+     "hasDeepStats": true
+    }
+   ]
+  }
+ ],
+ "statsSection": null
+}

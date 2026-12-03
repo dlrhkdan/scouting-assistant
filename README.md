@@ -50,9 +50,11 @@ python3 scout.py show "Choi Woo-Jin@Jeonbuk Hyundai Motors FC"
 ## 3. 데이터
 
 - 파일: `data/players.csv`
-- **59명** (K1 20명, K2 39명), FotMob 공개 선수 페이지 기준.
-- **2026-10-27** 기준으로 팀별로 모았고, 수집은 별도의 Claude 채팅의 도움을 받았습니다. 모든 행에 `as_of_date` = 2026-10-27과 FotMob 선수 페이지 링크(`source`)가 있습니다.
-- **선정 기준:** 24세 이하이고, 팀 페이지에서 풀백이나 윙백으로 표시된 선수.
+- **171명** (K1 75명, K2 96명), FotMob 공개 페이지 기준. Project 2에서 U24 59명 → K리그 1·2 전체 풀백으로 넓혔습니다.
+- **2026-12-03** 기준으로 `tools/fetch_fotmob.py`가 리그 → 팀 스쿼드 → 선수 페이지 순서로 모았습니다. 숫자는 페이지에 들어 있는 값을 그대로 복사하고, 원본은 `data/raw/2026-12-03/`에 남겨 두었습니다. 모든 행에 `as_of_date`와 FotMob 선수 페이지 링크(`source`)가 있습니다.
+- **선정 기준:** 스쿼드 페이지 포지션에 LB, RB, LWB, RWB 중 하나라도 있는 선수 + Project 1의 59명. U24만 보려면 `--max-age 24`를 씁니다.
+- 데이터 검사: `python3 tests/check_data.py` (형식·범위·중복·나이 확인).
+- Project 1 때 적은 메모는 `(10-27 note)`를 붙여 남겼습니다. 지금은 맞지 않을 수 있습니다.
 - 누적 기록은 시즌 합계이고, 90분당 값은 `scout.py`가 `league_minutes`로 계산합니다.
 - `duels_won_pct`는 FotMob의 "볼 경합 성공 %" 값입니다. `ground_duels_won_pct`와는 서로 비교하지 않습니다.
 - `rating_*` 칸은 제 평가를 위해 일부러 비워 두었습니다.
@@ -111,8 +113,8 @@ python3 scout.py show "Choi Woo-Jin@Jeonbuk Hyundai Motors FC"
 
 ## 8. 알려진 한계
 
-- **한 시점 데이터**(2026-10-27)이고, **FotMob 하나만** 사용했으며 다른 출처로 교차 확인하지 않았습니다.
-- **출전 시간 빈칸:** Ahn Jae-Min, Choi Jae-Hyeok, Lim Jun-Young, Joao Pedro는 K리그 출전 시간이 없어 순위에 넣을 수 없습니다.
+- **한 시점 데이터**(2026-12-03)이고, **FotMob 하나만** 사용했으며 다른 출처로 교차 확인하지 않았습니다.
+- **출전 시간 빈칸:** 8명은 2026 K리그 출전 기록이 없어 순위에 넣을 수 없습니다 (`python3 tests/check_data.py`의 `Blank league_minutes`).
 - **듀얼 % 종류:** Kim Ju-Sung과 Son Ho-Jun은 notes에 전체인지 지상인지 적혀 있지 않습니다. 값은 전체 듀얼로 처리되며, FotMob에서 확인이 필요합니다.
 - **지상 듀얼 값이 적음:** `ground_duels_won_pct`가 있는 행은 4개뿐입니다.
 - **아주 작은 표본의 비율**(예: 크로스 2/2 = 100%)은 원래 개수를 함께 보여줘도 믿기 어렵습니다.
@@ -126,4 +128,4 @@ python3 scout.py show "Choi Woo-Jin@Jeonbuk Hyundai Motors FC"
 2. `CLAUDE.md`: 이 프로젝트에서 Claude Code가 따르는 규칙
 3. `.claude/commands/report.md`: `/report` 슬래시 명령어
 4. `tests/check_per90.py`: 90분당 값 독립 검증 (5/5 PASS)
-5. `data/players.csv`: 59명 데이터
+5. `data/players.csv`: K리그 1·2 풀백 171명 데이터 (2026-12-03)

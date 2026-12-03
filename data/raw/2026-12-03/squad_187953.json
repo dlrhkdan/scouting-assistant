@@ -1,0 +1,215 @@
+{
+ "team_id": "187953",
+ "members": [
+  {
+   "id": "34248",
+   "name": "Seol Ki-Hyeon",
+   "group": "coach",
+   "positions": null
+  },
+  {
+   "id": "935922",
+   "name": "Jeong Jin-Wook",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "2001745",
+   "name": "Han Jun-Sung",
+   "group": "keepers",
+   "positions": null
+  },
+  {
+   "id": "654128",
+   "name": "Choe Pil-Su",
+   "group": "keepers",
+   "positions": "GK"
+  },
+  {
+   "id": "1414584",
+   "name": "Kang Joon-Mo",
+   "group": "defenders",
+   "positions": "RW"
+  },
+  {
+   "id": "307931",
+   "name": "Lee Seul-Chan",
+   "group": "defenders",
+   "positions": "RM,RB"
+  },
+  {
+   "id": "1711632",
+   "name": "Cha Jun-young",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1365937",
+   "name": "Yeo Jae-Yul",
+   "group": "defenders",
+   "positions": "CB,RB"
+  },
+  {
+   "id": "1682715",
+   "name": "Choi Jun-Yeong",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1149536",
+   "name": "Pyo Geon-Hee",
+   "group": "defenders",
+   "positions": "LB,RB,CM,CB,RWB,RM"
+  },
+  {
+   "id": "1467369",
+   "name": "Lee Yu-Chan",
+   "group": "defenders",
+   "positions": "LB,LM,LWB,LW"
+  },
+  {
+   "id": "1440074",
+   "name": "Kim Hyeon-Deok",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1714861",
+   "name": "Kim Dae-Hyeon",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "1326513",
+   "name": "Hong Uk-Hyeon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1337088",
+   "name": "Park Jae-Hyun",
+   "group": "defenders",
+   "positions": "LWB"
+  },
+  {
+   "id": "1337160",
+   "name": "Kim Dong-Gook",
+   "group": "defenders",
+   "positions": null
+  },
+  {
+   "id": "735040",
+   "name": "Park Yo-Han",
+   "group": "defenders",
+   "positions": "RB"
+  },
+  {
+   "id": "1254195",
+   "name": "Yoon Byung-Kwon",
+   "group": "defenders",
+   "positions": "CB"
+  },
+  {
+   "id": "1836696",
+   "name": "Moon Seung-Min",
+   "group": "midfielders",
+   "positions": "CM,CAM"
+  },
+  {
+   "id": "1697291",
+   "name": "Cho Young-Kwang",
+   "group": "midfielders",
+   "positions": "ST"
+  },
+  {
+   "id": "828378",
+   "name": "Choi Won-Chul",
+   "group": "midfielders",
+   "positions": "CM,CDM"
+  },
+  {
+   "id": "1612426",
+   "name": "Park Sang-Jun",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1135880",
+   "name": "Sung Ho-Yeung",
+   "group": "midfielders",
+   "positions": "CAM,LM,RWB,RW"
+  },
+  {
+   "id": "1135993",
+   "name": "Myung Se-Jin",
+   "group": "midfielders",
+   "positions": "LW"
+  },
+  {
+   "id": "1458229",
+   "name": "Lee Jun-Gyu",
+   "group": "midfielders",
+   "positions": "CAM,LM,LW,CM"
+  },
+  {
+   "id": "2001735",
+   "name": "Park Hyung-Bin",
+   "group": "midfielders",
+   "positions": null
+  },
+  {
+   "id": "1136247",
+   "name": "Gwak Seong-Uk",
+   "group": "midfielders",
+   "positions": "CM,CAM"
+  },
+  {
+   "id": "2027607",
+   "name": "Miguel Baggio",
+   "group": "midfielders",
+   "positions": "CM"
+  },
+  {
+   "id": "1135913",
+   "name": "Lee Seung-Jae",
+   "group": "attackers",
+   "positions": "RW,ST,LM,LW,RM"
+  },
+  {
+   "id": "746815",
+   "name": "Beka Mikeltadze",
+   "group": "attackers",
+   "positions": "ST,LW"
+  },
+  {
+   "id": "794833",
+   "name": "Lee Kang-Uk",
+   "group": "attackers",
+   "positions": "RW,RM"
+  },
+  {
+   "id": "1270015",
+   "name": "Seol Hyeon-Jin",
+   "group": "attackers",
+   "positions": "ST,LM"
+  },
+  {
+   "id": "1367937",
+   "name": "Woo Je-Wook",
+   "group": "attackers",
+   "positions": "ST"
+  },
+  {
+   "id": "554295",
+   "name": "Rúben Macedo",
+   "group": "attackers",
+   "positions": "LW"
+  },
+  {
+   "id": "1200946",
+   "name": "Maissa Fall",
+   "group": "attackers",
+   "positions": "ST"
+  }
+ ]
+}
