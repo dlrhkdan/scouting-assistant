@@ -44,6 +44,7 @@ python3 scout.py show    "Name@Team"
 python3 scout.py note    "Name@Team" "text" [--date YYYY-MM-DD]
 python3 scout.py grades  "Name@Team" ...
 python3 scout.py similar "Name@Team" [--top N] [filters]
+python3 scout.py role    attacking|defensive|buildup [--top N] [filters]   (role --list: weights)
 python3 scout.py rate    "Name@Team" [--speed N] [--buildup N] [--defending N] [--crossing N] [--stamina N]
 python3 scout.py metrics
 ```
@@ -61,12 +62,15 @@ Similar players (`similar`): 9 metrics (passes/90, pass acc, crosses/90, cross a
 interceptions/90, recoveries/90, duels %, aerial %), z-scores within each player's own league
 (pool 600+ min, population sd), distance = RMS of z differences over shared metrics (min 7).
 Results are listed per league. It is profile similarity, not level: say so when quoting it.
+Role scores (`role`): weighted mean of league percentiles (same pool/rule as stat grades), 0-100,
+per league; missing metric -> weights renormalised + `partial`. Weights live in scout.py `ROLES`
+and are the user's choice (draft approved 2026-12-03) — never change them without approval.
 Slash commands: `/compare`, `/report`, `/note` (in `.claude/commands/`).
 
 ## Verification
 
 After changing scout.py, run `python3 tests/check_per90.py`, `python3 tests/check_grades.py` and
-`python3 tests/check_similar.py` (all recompute values from the CSV without importing scout.py;
+`python3 tests/check_similar.py` and `python3 tests/check_roles.py` (all recompute values from the CSV without importing scout.py;
 exit 1 on any mismatch). Record verification cases in
 `docs/verification.md`, with actual results copied from command output only.
 

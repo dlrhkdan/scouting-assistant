@@ -27,7 +27,7 @@ python3 scout.py --help
 python3 scout.py metrics
 ```
 
-하위 명령: `list`, `rank`, `compare`, `show`, `grades`, `similar`, `rate`, `note`, `metrics`.
+하위 명령: `list`, `rank`, `compare`, `show`, `grades`, `similar`, `role`, `rate`, `note`, `metrics`.
 주요 필터: `--league K1|K2|all`, `--min-minutes 600`, `--include-small`, `--specialists`, `--side L|R`, `--max-age N`, `--save`.
 
 예시:
@@ -48,6 +48,10 @@ python3 scout.py grades "Choi Woo-Jin@Jeonbuk Hyundai Motors FC" "Kim Jae-Hyun@F
 # 검증된 선수와 기록 프로필이 비슷한 24세 이하 풀백 (리그별 상위 10명)
 python3 scout.py similar "Hwang Jae-Won@Daegu FC" --max-age 24
 
+# 역할별 점수: 24세 이하 공격형 풀백 순위 (리그별, 지표별 백분위 함께 표시)
+python3 scout.py role attacking --max-age 24 --top 10
+python3 scout.py role --list    # 역할별 지표와 가중치
+
 # 내가 직접 본 선수에게 평점 입력 (1–10, 준 항목만 바뀜)
 python3 scout.py rate "Kim Jae-Hyun@FC Anyang" --defending 7 --crossing 6
 ```
@@ -56,11 +60,21 @@ python3 scout.py rate "Kim Jae-Hyun@FC Anyang" --defending 7 --crossing 6
 - 기록 등급(`grades`, `show`): `scout.py`가 같은 리그 600분 이상 풀백 안에서 백분위를 계산해 1–10으로 바꾼 값입니다. buildup(패스/90, 패스 성공률), defending(태클·인터셉트·리커버리/90), crossing(크로스/90, 크로스 성공률. 시도 10회 이상일 때만) 세 항목만 있습니다. speed와 stamina는 데이터가 없어 등급이 없습니다. CSV에 저장하지 않습니다.
 - 내 평점(`rate`): 직접 본 선수에게만 제가 매기는 1–10점이고, CSV의 `rating_*` 칸에 저장됩니다.
 
+**역할별 점수(`role`)는 리그 안 백분위의 가중 평균(0–100)입니다.** 가중치는 `scout.py`의 `ROLES`에 있고 제가 정한 값입니다.
+
+| 역할 | 지표 (가중치 %) |
+|---|---|
+| attacking | 크로스/90 25, 공격포인트/90 20, 패스/90 20, 크로스 성공률 15, 패스 성공률 10, 리커버리/90 10 |
+| defensive | 태클/90 25, 인터셉트/90 25, 경합 승률 20, 공중볼 승률 15, 리커버리/90 15 |
+| buildup | 패스/90 35, 패스 성공률 35, 리커버리/90 15, 인터셉트/90 15 |
+
+총점 옆에 지표별 백분위가 모두 나옵니다. 크로스 시도가 10회 미만이면 크로스 성공률을 빼고 남은 가중치로 계산하며 `partial`로 표시합니다. 점수는 리그 안 상대 위치라서 K1 점수와 K2 점수는 서로 비교하지 않습니다.
+
 **비슷한 선수(`similar`)는 기록 프로필 유사도입니다.** 9개 지표(패스/90, 패스 성공률, 크로스/90, 크로스 성공률, 태클·인터셉트·리커버리/90, 경합 승률, 공중볼 승률)를 각 선수의 리그 안에서 z-점수로 바꾸고, 지표별 차이의 제곱평균제곱근(RMS)을 거리로 씁니다. 작을수록 비슷합니다. 결과는 리그별로 따로 나오고, 리그 수준 차이는 보정하지 않습니다. z-점수에는 성향과 수준이 함께 들어 있어서 순수한 플레이 스타일 비교는 아닙니다.
 
 선수는 `Name@Team` 형식으로 지정합니다. 같은 이름이 다른 클럽에 있을 수 있기 때문입니다.
 
-기본 동작: K1과 K2는 따로 순위를 매깁니다(`--combine`으로 합치면 리그 칸이 남습니다). 리그 출전 600분 미만이거나 출전 시간이 비어 있는 선수는 `small sample`로 표시되고, `--include-small`을 쓰지 않으면 순위에서 빠집니다. 600–899분 선수는 순위에 남지만 `low minutes (<900)`으로 표시됩니다(`small sample`은 순위 제외, `low minutes`는 포함하되 주의 표시). 전환 선수(예: `CB/LB`)는 포함되며 따로 표시됩니다. `--specialists`는 첫 포지션이 LB, RB, LWB, RWB인 선수만 남깁니다. 종합 점수는 없습니다.
+기본 동작: K1과 K2는 따로 순위를 매깁니다(`--combine`으로 합치면 리그 칸이 남습니다). 리그 출전 600분 미만이거나 출전 시간이 비어 있는 선수는 `small sample`로 표시되고, `--include-small`을 쓰지 않으면 순위에서 빠집니다. 600–899분 선수는 순위에 남지만 `low minutes (<900)`으로 표시됩니다(`small sample`은 순위 제외, `low minutes`는 포함하되 주의 표시). 전환 선수(예: `CB/LB`)는 포함되며 따로 표시됩니다. `--specialists`는 첫 포지션이 LB, RB, LWB, RWB인 선수만 남깁니다. 종합 점수는 역할별 점수(`role`)만 있고, 항상 지표별 점수와 함께 나옵니다.
 
 ## 3. 데이터
 

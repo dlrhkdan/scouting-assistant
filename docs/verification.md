@@ -25,6 +25,9 @@
 | Q. 비슷한 선수 독립 계산 (2026-12-03) | `python3 tests/check_similar.py`<br>(내부에서 기준 선수 4명에 대해 `python3 scout.py similar "<선수>" --top 0` 실행) | CSV에서 직접 계산한 후보 전체 목록(순서·거리)과 scout.py 출력이 일치, 기준 선수 본인은 목록에 없음, 같은 리그 A↔B 거리가 같음 | 8개 목록 모두 `OK` (예: `Hwang Jae-Won @ Daegu FC -> K2: 68 candidates OK (1st: Jang Yeong-Woo @ Suwon FC 0.52)`). 대칭: Hwang Jae-Won ↔ Lee Sang-Min `0.59 vs 0.59 OK`, Choi Woo-Jin ↔ Kim Jae-Hyun `0.74 vs 0.74 OK`. `Checks: 10, mismatches: 0 - PASS`, exit=0 | 통과 |
 | R. 비슷한 선수 검증이 오류를 잡는지 | 스크래치 복사본 2개: ① 모집단 표준편차 → 표본 표준편차, ② 거리 분모를 공통 지표 수 → 지표 9개 고정. 각각 `python3 tests/check_similar.py` (저장소 파일은 수정하지 않음) | 둘 다 FAIL, exit=1 | ① `Checks: 10, mismatches: 8 - FAIL`, exit=1<br>② `Checks: 10, mismatches: 8 - FAIL`, exit=1 | 통과 |
 | S. 기존 검증 재실행 (similar 추가 후) | `python3 tests/check_per90.py`<br>`python3 tests/check_grades.py` | 변화 없음 | `8/8 match - PASS`<br>`348/348 match - PASS` | 통과 |
+| T. 역할별 점수 독립 계산 (2026-12-03) | `python3 tests/check_roles.py`<br>(내부에서 `python3 scout.py role attacking`, `defensive`, `buildup` 실행) | 역할 3개 × 리그 2개 순위표 전체(순서, 총점, 지표별 백분위, partial 표시)가 CSV 독립 계산과 일치 | 6개 표 모두 `OK` (K1 47행, K2 69행). 예: `attacking K2: 69 rows OK (1st: Kim Min-Woo @ Suwon Samsung Bluewings 86.3; partial rows: 1)`, `defensive K1: 47 rows OK (1st: Song Jun-Seok @ Gimcheon Sangmu 88.2; partial rows: 0)`. `Tables checked: 6, mismatches: 0 - PASS`, exit=0 | 통과 |
+| U. 역할 점수 검증이 오류를 잡는지 | 스크래치 복사본 2개: ① attacking 가중치 ga 20→25, passes 20→15, ② 총점 분모를 남은 가중치 합 → 100 고정 (partial 행만 달라짐). 각각 `python3 tests/check_roles.py` (저장소 파일은 수정하지 않음) | 둘 다 FAIL, exit=1 | ① `Tables checked: 6, mismatches: 2 - FAIL`, exit=1<br>② `Tables checked: 6, mismatches: 2 - FAIL`, exit=1 | 통과 |
+| V. 기존 검증 재실행 (role 추가 후) | `python3 tests/check_per90.py`<br>`python3 tests/check_grades.py`<br>`python3 tests/check_similar.py` | 변화 없음 | `8/8 match - PASS`<br>`348/348 match - PASS`<br>`Checks: 10, mismatches: 0 - PASS` | 통과 |
 
 ## C 상세: tests/check_per90.py 출력
 

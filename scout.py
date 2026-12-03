@@ -9,6 +9,7 @@ Every number shown to the user comes from this script. Standard library only.
     python3 scout.py show "Name@Team"
     python3 scout.py grades "Name@Team" ...
     python3 scout.py similar "Name@Team" [--top N] [filters]
+    python3 scout.py role attacking|defensive|buildup [--top N] [filters]
     python3 scout.py rate "Name@Team" --defending 7 [--speed N ...]
     python3 scout.py note "Name@Team" "text"
 """
@@ -66,6 +67,15 @@ MIN_CROSS_ATTEMPTS = 10  # below this, cross accuracy is left out of the crossin
 SIMILAR_METRICS = ["passes", "pass_acc", "crosses", "cross_acc", "tackles", "interceptions",
                    "recoveries", "duels", "aerial"]
 SIMILAR_MIN_COMMON = 7
+
+# Role scores (user-chosen weights, edit here): weighted mean of league percentiles
+# (same pool and percentile rule as stat grades). Missing metrics -> weights renormalised,
+# row flagged "partial".
+ROLES = {
+    "attacking": {"crosses": 25, "ga": 20, "passes": 20, "cross_acc": 15, "pass_acc": 10, "recoveries": 10},
+    "defensive": {"tackles": 25, "interceptions": 25, "duels": 20, "aerial": 15, "recoveries": 15},
+    "buildup": {"passes": 35, "pass_acc": 35, "recoveries": 15, "interceptions": 15},
+}
 
 
 def die(msg):
@@ -248,6 +258,34 @@ def similarity(a, b, zs):
     if len(diffs) < SIMILAR_MIN_COMMON:
         return None
     return math.sqrt(sum(d * d for _, d in diffs) / len(diffs)), diffs
+
+
+def pool_values(players):
+    """{(league, metric): [values]} over each league's grading pool."""
+    keys = {k for w in ROLES.values() for k in w}
+    out = {}
+    for lg in ("K1", "K2"):
+        pool = grade_pool(players, lg)
+        for k in keys:
+            out[(lg, k)] = [v for v in (grade_value(q, k) for q in pool) if v is not None]
+    return out
+
+
+def role_score(p, role, pv):
+    """(score 0-100 or None, {metric: percentile or None}, partial)."""
+    parts, total, wsum = {}, 0.0, 0
+    for k, w in ROLES[role].items():
+        v = grade_value(p, k)
+        vals = pv[(p["lg"], k)]
+        if v is None or not vals:
+            parts[k] = None
+            continue
+        parts[k] = percentile(v, vals)
+        total += w * parts[k]
+        wsum += w
+    if not wsum:
+        return None, parts, True
+    return total / wsum, parts, any(x is None for x in parts.values())
 
 
 def fmt_rating(p, attr):
@@ -510,6 +548,55 @@ def cmd_similar(players, args):
     return lines, f"similar_{slug(target['name'])}_{args.league}"
 
 
+def role_definitions():
+    lines = ["## Role definitions (weights in scout.py ROLES)", ""]
+    for role, w in ROLES.items():
+        lines.append(f"- **{role}**: " + ", ".join(f"{METRICS[k][0]} {v}%" for k, v in w.items()))
+    lines += ["", f"Score = weighted mean of league percentiles (pool: same league, {GRADE_POOL_MIN}+ league min; "
+              f"ties count half). Cross accuracy needs {MIN_CROSS_ATTEMPTS}+ attempts. Missing metrics: "
+              f"weights renormalised, flagged partial."]
+    return lines
+
+
+def cmd_role(players, args):
+    if args.list or not args.role:
+        return role_definitions(), "roles"
+    weights = ROLES[args.role]
+    pv = pool_values(players)
+    ps = apply_filters(players, args)
+    lines = [f"## Role score: {args.role} ({filter_desc(args)})", "",
+             "> Weights: " + ", ".join(f"{k} {v}%" for k, v in weights.items())
+             + f". Score 0-100 = weighted mean of league percentiles (pool: same league, {GRADE_POOL_MIN}+ "
+               f"league min). Relative to each league; K1 and K2 scores are not comparable.", ""]
+    for lg in ("K1", "K2"):
+        group = [p for p in ps if p["lg"] == lg]
+        if not group:
+            continue
+        small = [p for p in group if is_small(p, args.min_minutes)]
+        pool = group if args.include_small else [p for p in group if not is_small(p, args.min_minutes)]
+        scored, no_data = [], []
+        for p in pool:
+            sc, parts, partial = role_score(p, args.role, pv)
+            (no_data.append(p) if sc is None else scored.append((sc, p, parts, partial)))
+        scored.sort(key=lambda x: (-x[0], x[1]["id"]))
+        if args.top:
+            scored = scored[:args.top]
+        rows = []
+        for i, (sc, p, parts, partial) in enumerate(scored, 1):
+            flags = [f for f in (sample_flag(p, args.min_minutes), "partial" if partial else "") if f]
+            rows.append([i, p["id"], p["lg"], p["position"], kind_label(p), p["age"], fmt_minutes(p), f"{sc:.1f}"]
+                        + ["-" if parts[k] is None else f"{parts[k]:.1f}" for k in weights] + ["; ".join(flags)])
+        lines += [f"### {lg}", ""]
+        lines += table(["#", "Player", "Lg", "Pos", "Type", "Age", "League min", "Score"]
+                       + [f"{k} p ({w}%)" for k, w in weights.items()] + ["Flag"], rows)
+        if small and not args.include_small:
+            lines += ["", f"Excluded as small sample (<{args.min_minutes} min): {len(small)} players"]
+        if no_data:
+            lines += ["", "No data for this role: " + ", ".join(p["id"] for p in no_data)]
+        lines.append("")
+    return lines, f"role_{args.role}_{args.league}"
+
+
 def cmd_rate(players, args):
     p = resolve(players, args.player)
     new = {a: getattr(args, a) for a in RATING_ATTRS if getattr(args, a) is not None}
@@ -618,6 +705,10 @@ def main():
     sim = sub.add_parser("similar", parents=[common], help="players with the closest stat profile, per league")
     sim.add_argument("player", metavar="Name@Team")
     sim.add_argument("--top", type=int, default=10)
+    role = sub.add_parser("role", parents=[common], help="role score (weighted percentiles), per league")
+    role.add_argument("role", nargs="?", choices=list(ROLES))
+    role.add_argument("--list", action="store_true", help="show role metrics and weights")
+    role.add_argument("--top", type=int)
     rate = sub.add_parser("rate", help="set my own ratings (1-10) in the CSV")
     rate.add_argument("player", metavar="Name@Team")
     for a in RATING_ATTRS:
@@ -637,7 +728,7 @@ def main():
     if args.cmd == "compare" and len(args.players) < 2:
         die("compare needs at least two players.")
     cmds = {"list": cmd_list, "rank": cmd_rank, "compare": cmd_compare, "show": cmd_show, "grades": cmd_grades,
-            "similar": cmd_similar}
+            "similar": cmd_similar, "role": cmd_role}
     lines, name = cmds[args.cmd](players, args)
     print("\n".join(lines))
     if args.save:
