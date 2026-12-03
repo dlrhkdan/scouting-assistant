@@ -45,7 +45,7 @@ python3 scout.py show "Choi Woo-Jin@Jeonbuk Hyundai Motors FC"
 
 선수는 `Name@Team` 형식으로 지정합니다. 같은 이름이 다른 클럽에 있을 수 있기 때문입니다.
 
-기본 동작: K1과 K2는 따로 순위를 매깁니다(`--combine`으로 합치면 리그 칸이 남습니다). 리그 출전 600분 미만이거나 출전 시간이 비어 있는 선수는 `small sample`로 표시되고, `--include-small`을 쓰지 않으면 순위에서 빠집니다. 전환 선수(예: `CB/LB`)는 포함되며 따로 표시됩니다. `--specialists`는 첫 포지션이 LB, RB, LWB, RWB인 선수만 남깁니다. 종합 점수는 없습니다.
+기본 동작: K1과 K2는 따로 순위를 매깁니다(`--combine`으로 합치면 리그 칸이 남습니다). 리그 출전 600분 미만이거나 출전 시간이 비어 있는 선수는 `small sample`로 표시되고, `--include-small`을 쓰지 않으면 순위에서 빠집니다. 600–899분 선수는 순위에 남지만 `low minutes (<900)`으로 표시됩니다(`small sample`은 순위 제외, `low minutes`는 포함하되 주의 표시). 전환 선수(예: `CB/LB`)는 포함되며 따로 표시됩니다. `--specialists`는 첫 포지션이 LB, RB, LWB, RWB인 선수만 남깁니다. 종합 점수는 없습니다.
 
 ## 3. 데이터
 

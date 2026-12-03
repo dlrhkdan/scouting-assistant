@@ -22,6 +22,7 @@ WATCHLIST = os.path.join(ROOT, "watchlist")
 REPORTS = os.path.join(ROOT, "reports")
 
 FB_ROLES = {"LB", "RB", "LWB", "RWB"}
+LOW_MINUTES = 900  # still ranked, but flagged "low minutes"
 LEAGUES = {"K League 1": "K1", "K League 2": "K2"}
 
 # key: (label, kind, columns, count column for pct)
@@ -87,6 +88,8 @@ def sample_flag(p, min_minutes):
         return "small sample (league minutes unknown)"
     if p["minutes"] < min_minutes:
         return "small sample"
+    if p["minutes"] < LOW_MINUTES:
+        return f"low minutes (<{LOW_MINUTES})"
     return ""
 
 
